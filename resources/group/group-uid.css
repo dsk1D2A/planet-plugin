@@ -1,0 +1,282 @@
+/* 星布谷地 · 群友UID */
+@font-face {
+  font-family: "HY-YuanLongHei";
+  src: url("../fonts/HY-YuanLongHei-75W.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --ink: #5b4a32;
+  --ink-2: #8b7757;
+  --ink-3: #b4a184;
+  --cream: #fffdf4;
+  --gold: #e7c46b;
+  --gold-deep: #c99b3f;
+  --line: rgba(178, 143, 82, 0.22);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  width: 960px;
+  background: transparent;
+  color: var(--ink);
+  font-family: "HY-YuanLongHei", "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  width: 960px;
+  padding: 18px;
+  background: linear-gradient(180deg, #f8eecd 0%, #f5e8c6 46%, #f2e3bd 100%);
+}
+
+.container {
+  position: relative;
+  width: 924px;
+  padding: 26px 30px 22px;
+  border-radius: 26px;
+  overflow: hidden;
+  background-color: #fbf5e4;
+  background-image: url("../img/page-repeat.png");
+  background-repeat: repeat;
+  background-size: 480px auto;
+  box-shadow: 0 10px 30px rgba(140, 109, 51, 0.12);
+}
+
+.bg-layer {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(120% 70% at 50% -10%, rgba(255, 248, 222, 0.95) 0%, rgba(255, 248, 222, 0) 60%),
+    linear-gradient(180deg, rgba(251, 245, 228, 0.32) 0%, rgba(251, 245, 228, 0.72) 100%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.container > *:not(.bg-layer) { position: relative; z-index: 1; }
+
+/* 顶部 */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.brand { display: flex; align-items: center; gap: 14px; }
+
+.brand-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 18px;
+  box-shadow: 0 6px 16px rgba(150, 118, 55, 0.22);
+}
+
+.brand-title { font-size: 28px; letter-spacing: 2px; color: #5c4a2f; line-height: 1.15; }
+.brand-sub {
+  margin-top: 4px;
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #a38d68;
+  font-weight: 600;
+}
+
+.topbar-right { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+
+.pill {
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #7b6234;
+  background: #f6e2ac;
+  border: 1px solid rgba(190, 155, 92, 0.5);
+}
+
+.updated { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 12px; color: #a9926b; }
+
+/* 汇总 */
+.summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 22px 24px;
+  border-radius: 22px;
+  background: linear-gradient(120deg, #f9edcb 0%, #f3dfac 48%, #ecd098 100%);
+  border: 1px solid rgba(197, 158, 87, 0.32);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.summary-main { min-width: 0; }
+
+.group-name { font-size: 30px; color: #574526; letter-spacing: 1px; max-width: 400px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.group-sub { margin-top: 8px; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 13px; color: #8f7649; }
+
+.summary-stats { display: flex; gap: 10px; flex: 0 0 auto; }
+
+.s-stat {
+  width: 94px;
+  padding: 10px 0 12px;
+  border-radius: 16px;
+  text-align: center;
+  background: rgba(255, 252, 240, 0.7);
+  border: 1px solid rgba(181, 146, 80, 0.3);
+}
+
+.s-stat b { display: block; font-size: 27px; line-height: 1.1; color: #5c4a2c; }
+.s-stat span { display: block; margin-top: 5px; font-size: 12px; color: #8d7550; }
+.s-stat.highlight { background: rgba(255, 249, 228, 0.92); }
+.s-stat.highlight b { color: #b07723; }
+.s-stat.hexia { background: linear-gradient(180deg, #eaf6e5, #dcefd6); border-color: rgba(105, 158, 106, 0.35); }
+.s-stat.hexia b { color: #4c8a57; }
+.s-stat.tafa { background: linear-gradient(180deg, #fdf1d2, #f7e3b4); border-color: rgba(199, 152, 55, 0.4); }
+.s-stat.tafa b { color: #b07c1f; }
+
+/* 列表 */
+.list-card {
+  margin-top: 20px;
+  padding: 20px 22px 22px;
+  border-radius: 22px;
+  background: rgba(255, 253, 244, 0.88);
+  border: 1px solid var(--line);
+  box-shadow: 0 8px 22px rgba(150, 118, 55, 0.08);
+}
+
+.list-head, .row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.list-head {
+  padding: 0 12px 12px;
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #a89472;
+  border-bottom: 1px dashed rgba(178, 143, 82, 0.35);
+}
+
+.col-rank { width: 40px; flex: 0 0 auto; text-align: center; }
+.col-user { flex: 1 1 auto; min-width: 0; display: flex; align-items: center; gap: 12px; }
+.col-uid { width: 148px; flex: 0 0 auto; }
+.col-planet { width: 92px; flex: 0 0 auto; text-align: center; }
+.col-region { width: 84px; flex: 0 0 auto; text-align: center; }
+.col-days { width: 68px; flex: 0 0 auto; text-align: center; }
+
+.rows { padding-top: 6px; }
+
+.row {
+  padding: 11px 12px;
+  border-radius: 16px;
+}
+
+.row + .row { margin-top: 2px; }
+.row:nth-child(even) { background: rgba(249, 242, 222, 0.55); }
+
+.rank-num { font-style: normal; font-family: "Segoe UI", sans-serif; font-size: 14px; color: #b5a184; }
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  flex: 0 0 auto;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f2e3bd;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 3px 8px rgba(146, 112, 47, 0.14);
+}
+
+.avatar img { width: 100%; height: 100%; object-fit: cover; }
+.avatar i { font-style: normal; font-size: 17px; color: #8a6c33; }
+
+.user-text { min-width: 0; display: flex; flex-direction: column; }
+.user-name { font-size: 16px; color: #5b4a32; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.user-game { margin-top: 3px; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 11px; color: #a89472; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.uid { font-style: normal; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 15px; font-weight: 700; color: #7a5f2c; letter-spacing: .4px; }
+.region { font-style: normal; font-size: 12px; color: #8d7550; background: rgba(231, 196, 107, 0.2); padding: 3px 9px; border-radius: 999px; }
+.col-days { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 14px; color: #6d5729; }
+
+/* 星球徽章：禾夏（绿色水乡）/ 塔法（金色草原） */
+.planet-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-style: normal;
+  font-size: 13px;
+  letter-spacing: 1px;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.planet-badge::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.planet-badge.hexia {
+  color: #3f7d4f;
+  background: linear-gradient(180deg, #e8f6e2, #d3ecd0);
+  border-color: rgba(96, 158, 105, 0.38);
+}
+.planet-badge.hexia::before {
+  background: radial-gradient(circle at 30% 30%, #a9dfae, #4f9459);
+  box-shadow: 0 0 6px rgba(79, 148, 89, 0.55);
+}
+
+.planet-badge.tafa {
+  color: #9a6816;
+  background: linear-gradient(180deg, #fdf0cf, #f6dfa8);
+  border-color: rgba(201, 155, 63, 0.42);
+}
+.planet-badge.tafa::before {
+  background: radial-gradient(circle at 30% 30%, #ffd98a, #c98a1f);
+  box-shadow: 0 0 6px rgba(201, 138, 31, 0.55);
+}
+
+.planet-badge.unknown {
+  color: #8d7550;
+  background: rgba(238, 230, 209, 0.85);
+  border-color: rgba(178, 143, 82, 0.3);
+}
+.planet-badge.unknown::before { background: #b9a684; }
+
+.empty { padding: 30px 0 16px; text-align: center; }
+
+/* 成员很多时压缩行高，避免图片过长 */
+.list-card.many .row { padding: 7px 12px; }
+.list-card.many .avatar { width: 34px; height: 34px; }
+.list-card.many .user-name { font-size: 15px; }
+.list-card.many .user-game { font-size: 10px; }
+.list-card.many .uid { font-size: 14px; }
+.empty-icon { font-size: 36px; color: #dcc07a; }
+.empty-title { margin-top: 8px; font-size: 19px; color: #7a6440; }
+.empty-sub { margin-top: 6px; font-size: 13px; color: #a38e6b; }
+
+/* 页脚 */
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 18px;
+  padding: 0 6px;
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 12px;
+  color: #a89472;
+}
+
+.footer-left { display: flex; align-items: center; gap: 7px; }
+.footer-dot { width: 6px; height: 6px; border-radius: 50%; background: #d9ac52; }
+.footer-right .version { margin-left: 4px; color: #c1a877; }

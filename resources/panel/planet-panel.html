@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>星布谷地 · 星球名片</title>
+  <link rel="stylesheet" href="{{pluResPath}}panel/planet-panel.css">
+</head>
+<body>
+<div class="page">
+  <div class="container" id="container">
+    <div class="bg-layer"></div>
+
+    <header class="topbar">
+      <div class="brand">
+        <img class="brand-icon" src="{{pluResPath}}img/app-icon.png" alt="">
+        <div class="brand-text">
+          <div class="brand-title">星布谷地</div>
+          <div class="brand-sub">PETIT PLANET · 星球名片</div>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <span class="pill {{isSelf ? 'pill-self' : 'pill-other'}}">{{isSelf ? '我的星球' : '星球查询'}}</span>
+        <span class="updated">更新于 {{updatedAtText}}</span>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-deco star-a">✦</div>
+      <div class="hero-deco star-b">✦</div>
+      <div class="hero-deco ring"></div>
+      <div class="hero-main">
+        <div class="avatar-wrap">
+          {{if avatar}}
+          <img class="avatar" src="{{avatar}}" alt="">
+          {{else}}
+          <div class="avatar avatar-fallback">{{nicknameShort}}</div>
+          {{/if}}
+          <span class="online-dot {{online ? 'on' : ''}}"></span>
+        </div>
+        <div class="hero-info">
+          <div class="nick-row">
+            <span class="nick">{{nickname}}</span>
+            {{if online}}<span class="online-tag">在线</span>{{/if}}
+          </div>
+          <div class="id-row">
+            <span class="uid-chip">UID {{uid}}</span>
+            <span class="region-chip">{{regionName}}</span>
+          </div>
+          <div class="galaxy-row">
+            <span class="galaxy-badge">{{galaxyName}}星系</span>
+            <span class="planet-name">{{planetName}}</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-label">已入住</div>
+          <div class="stat-value">{{daysText}}<span class="unit">天</span></div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">露卡树</div>
+          <div class="stat-value">{{treeLevel}}<span class="unit">级</span></div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">房屋评分</div>
+          <div class="stat-value {{houseScore === '-' ? 'muted' : ''}}">{{houseScore}}</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">相识友邻</div>
+          <div class="stat-value">{{friendsText}}<span class="unit">位</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card neighbors-card">
+      <div class="sec-head">
+        <span class="sec-star">✦</span>
+        <h3>入住友邻</h3>
+        <span class="sec-tip">已入住 {{neighborCount}} 位友邻</span>
+      </div>
+      {{if hasNeighbors}}
+      <div class="neighbor-body">
+        <div class="neighbor-list">
+          {{each neighbors item}}
+          <div class="neighbor">
+            <div class="neighbor-icon">
+              {{if item.icon}}
+              <img src="{{item.icon}}" alt="">
+              {{else}}
+              <span class="neighbor-fallback">✦</span>
+              {{/if}}
+            </div>
+            <div class="neighbor-name">{{item.name}}</div>
+            <div class="neighbor-favor">{{item.favorText}}</div>
+          </div>
+          {{/each}}
+        </div>
+        {{if neighborCount <= 6}}
+        <div class="neighbor-note">
+          <div class="note-planet">
+            <i class="note-ring"></i>
+            <i class="note-dot"></i>
+          </div>
+          <div class="note-title">星海漫游中</div>
+          <div class="note-sub">与友邻一起，把星球变成家</div>
+        </div>
+        {{/if}}
+      </div>
+      {{else}}
+      <div class="empty">
+        <div class="empty-icon">✦</div>
+        <div class="empty-title">还没有友邻入住</div>
+        <div class="empty-sub">去星海漫游，认识新的伙伴吧~</div>
+      </div>
+      {{/if}}
+    </section>
+
+    <section class="card codex-card">
+      <div class="sec-head">
+        <span class="sec-star">✦</span>
+        <h3>万象收藏</h3>
+        <span class="sec-tip">万象收藏值 <b>{{codex.scoreText}}</b></span>
+      </div>
+
+      <div class="codex-body">
+        <div class="codex-left">
+          <div class="donut" style="--percent: {{codex.percent}};">
+            <div class="donut-inner">
+              <div class="donut-value">{{codex.percentText}}</div>
+              <div class="donut-label">收集度</div>
+            </div>
+          </div>
+          <div class="collected">
+            已收集 <b>{{codex.collectedText}}</b> <span>/ {{codex.totalText}}</span>
+          </div>
+        </div>
+
+        <div class="cat-grid">
+          {{if codex.list.length === 0}}
+          <div class="cat-empty">还没有获取到万象收藏数据，过几分钟再试试吧~</div>
+          {{/if}}
+          {{each codex.list item}}
+          <div class="cat" style="--cat-color: {{item.color}}; --cat-soft: {{item.soft}};">
+            <div class="cat-icon">
+              {{if item.icon}}
+              <img src="{{pluResPath}}img/{{item.icon}}" alt="">
+              {{/if}}
+            </div>
+            <div class="cat-main">
+              <div class="cat-row">
+                <span class="cat-name">{{item.name}}</span>
+                <span class="cat-count">{{item.curText}}<span class="cat-total"> / {{item.totalText}}</span></span>
+              </div>
+              <div class="cat-bar"><i style="width: {{item.percent}}%;"></i></div>
+            </div>
+          </div>
+          {{/each}}
+        </div>
+      </div>
+
+      <div class="codex-tip">
+        <span class="tip-star">✦</span>{{codex.tip}}
+        <span class="tip-note">图鉴数据可能存在更新延迟，请以游戏内实际显示为准</span>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <span class="footer-dot"></span>数据来自米游社 · 星布谷地星球名片
+      </div>
+      <div class="footer-right">{{@copyright}}</div>
+    </footer>
+  </div>
+</div>
+</body>
+</html>

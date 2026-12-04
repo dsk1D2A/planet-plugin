@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>星布谷地 · 指令说明</title>
+  <link rel="stylesheet" href="{{pluResPath}}help/help.css">
+</head>
+<body>
+<div class="page">
+  <div class="container" id="container">
+    <div class="bg-layer"></div>
+
+    <header class="topbar">
+      <div class="brand">
+        <img class="brand-icon" src="{{pluResPath}}img/app-icon.png" alt="">
+        <div class="brand-text">
+          <div class="brand-title">星布谷地 · 指令说明</div>
+          <div class="brand-sub">PETIT PLANET · COMMAND GUIDE</div>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <span class="pill">插件帮助</span>
+        <span class="updated">收录 {{recipeTotal}} 道料理</span>
+      </div>
+    </header>
+
+    <section class="prefix-card">
+      <div class="prefix-label">前缀约定</div>
+      <div class="prefix-items">
+        <div class="prefix-item">
+          <span class="key-badge star">^</span>
+          <span class="prefix-text">星布谷地专用前缀</span>
+        </div>
+        <div class="prefix-item">
+          <span class="key-badge hash">#</span>
+          <span class="prefix-text">原神 / 米游社通用指令</span>
+        </div>
+      </div>
+      <div class="prefix-tip">本插件只占用 <b>^</b> 前缀，后面不用再加游戏名</div>
+    </section>
+
+    <div class="cards">
+      <section class="card">
+        <div class="card-head">
+          <span class="card-icon blue">名</span>
+          <div class="card-title-wrap">
+            <div class="card-title">星球名片</div>
+            <div class="card-sub">米游社 · 星布谷地星球数据</div>
+          </div>
+        </div>
+        <div class="rows">
+          <div class="row"><span class="cmd">^更新面板</span><span class="desc">更新并查看自己的星球名片</span></div>
+          <div class="row"><span class="cmd">^面板</span><span class="desc">查看自己的星球名片（走缓存）</span></div>
+          <div class="row"><span class="cmd">^面板 101387988</span><span class="desc">查看指定 UID 的公开名片</span></div>
+          <div class="row"><span class="cmd">^刷新面板 101387988</span><span class="desc">强制刷新指定 UID</span></div>
+          <div class="row"><span class="cmd">^名片</span><span class="desc">同 ^面板</span></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <span class="card-icon green">友</span>
+          <div class="card-title-wrap">
+            <div class="card-title">群友 UID</div>
+            <div class="card-sub">本群已入住星布谷地的群友</div>
+          </div>
+        </div>
+        <div class="rows">
+          <div class="row"><span class="cmd">^群友uid</span><span class="desc">列出本群群友的星布谷地 UID</span></div>
+          <div class="row"><span class="cmd">^群友uid 刷新</span><span class="desc">忽略缓存重新获取</span></div>
+        </div>
+        <ul class="note-list">
+          <li>展示星布谷地 UID、星球（禾夏 / 塔法）、区服与入住天数</li>
+          <li>按 UID 从小到大排序</li>
+          <li>只统计已入住星布谷地的群友，不显示“有 Cookie 但没玩”的成员</li>
+          <li>首次统计约需数秒，之后走缓存会快很多</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <span class="card-icon gold">谱</span>
+          <div class="card-title-wrap">
+            <div class="card-title">菜谱图鉴</div>
+            <div class="card-sub">家常 / 珍稀 / 梦幻 · 共 {{recipeTotal}} 道</div>
+          </div>
+        </div>
+        <div class="rows">
+          <div class="row"><span class="cmd">^菜谱</span><span class="desc">按品级查看全部料理</span></div>
+          <div class="row"><span class="cmd">^菜谱 鱼</span><span class="desc">按品级、分类、食材、厨具、效果筛选</span></div>
+          <div class="row"><span class="cmd">^菌菇汤</span><span class="desc">查看食材、厨具、体力与特殊效果</span></div>
+          <div class="row"><span class="cmd">^菜谱 备注</span><span class="desc">查看攻略图底部的备注说明</span></div>
+        </div>
+        <div class="card-note">直接发送 ^料理名 即可看详情，支持别名与模糊匹配；食材圆点颜色代表品质等级。</div>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <span class="card-icon rose">钥</span>
+          <div class="card-title-wrap">
+            <div class="card-title">Cookie</div>
+            <div class="card-sub">复用原神插件的米游社登录</div>
+          </div>
+        </div>
+        <div class="rows">
+          <div class="row"><span class="cmd">#绑定cookie</span><span class="desc">绑定米游社 Cookie</span></div>
+          <div class="row"><span class="cmd">#刷新ck</span><span class="desc">Cookie 失效时重新获取</span></div>
+        </div>
+        <ul class="note-list">
+          <li>Cookie 由原神插件统一维护，本插件不额外保存、不修改</li>
+          <li>查询任意 UID 的公开名片，也需要先绑定 Cookie</li>
+          <li># 前缀属于原神 / 米游社通用指令，不是本插件前缀</li>
+          <li>绑定后发送 ^更新面板 即可生成你的星球名片</li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="steps">
+      <div class="steps-title">上手三步</div>
+      <div class="step-list">
+        <div class="step">
+          <span class="step-num">1</span>
+          <div class="step-text"><b>#绑定cookie</b><span>绑定米游社账号</span></div>
+        </div>
+        <div class="step-arrow">›</div>
+        <div class="step">
+          <span class="step-num">2</span>
+          <div class="step-text"><b>^更新面板</b><span>生成你的星球名片</span></div>
+        </div>
+        <div class="step-arrow">›</div>
+        <div class="step">
+          <span class="step-num">3</span>
+          <div class="step-text"><b>^群友uid / ^菜谱</b><span>探索群友与料理</span></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-left"><span class="footer-dot"></span>数据来自米游社 · 星布谷地 · 图鉴数据可能有数分钟延迟，请以游戏内为准</div>
+      <div class="footer-right">发送 ^帮助 随时查看 · {{@copyright}}</div>
+    </footer>
+  </div>
+</div>
+</body>
+</html>

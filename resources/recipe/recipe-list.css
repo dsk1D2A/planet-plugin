@@ -1,0 +1,234 @@
+/* 星布谷地 · 菜谱列表 */
+@font-face {
+  font-family: "HY-YuanLongHei";
+  src: url("../fonts/HY-YuanLongHei-75W.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --ink: #5b4a32;
+  --ink-2: #8b7757;
+  --ink-3: #b4a184;
+  --cream: #fffdf4;
+  --gold: #e7c46b;
+  --line: rgba(178, 143, 82, 0.22);
+  --cat-simple: #6f9b52;
+  --cat-signature: #5f8cbd;
+  --cat-banquet: #b06a86;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  width: 960px;
+  background: transparent;
+  color: var(--ink);
+  font-family: "HY-YuanLongHei", "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  width: 960px;
+  padding: 18px;
+  background: linear-gradient(180deg, #f8eecd 0%, #f5e8c6 46%, #f2e3bd 100%);
+}
+
+.container {
+  position: relative;
+  width: 924px;
+  padding: 26px 30px 22px;
+  border-radius: 26px;
+  overflow: hidden;
+  background-color: #fbf5e4;
+  background-image: url("../img/page-repeat.png");
+  background-repeat: repeat;
+  background-size: 480px auto;
+  box-shadow: 0 10px 30px rgba(140, 109, 51, 0.12);
+}
+
+.bg-layer {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(120% 70% at 50% -10%, rgba(255, 248, 222, 0.95) 0%, rgba(255, 248, 222, 0) 60%),
+    linear-gradient(180deg, rgba(251, 245, 228, 0.32) 0%, rgba(251, 245, 228, 0.72) 100%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.container > *:not(.bg-layer) { position: relative; z-index: 1; }
+
+/* 顶部 */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.brand { display: flex; align-items: center; gap: 14px; }
+
+.brand-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 18px;
+  box-shadow: 0 6px 16px rgba(150, 118, 55, 0.22);
+}
+
+.brand-title { font-size: 28px; letter-spacing: 2px; color: #5c4a2f; line-height: 1.15; }
+.brand-sub {
+  margin-top: 4px;
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #a38d68;
+  font-weight: 600;
+}
+
+.topbar-right { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+
+.pill {
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #7b6234;
+  background: #f6e2ac;
+  border: 1px solid rgba(190, 155, 92, 0.5);
+}
+
+.updated { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 12px; color: #a9926b; }
+
+/* 汇总 */
+.summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 20px 24px;
+  border-radius: 22px;
+  background: linear-gradient(120deg, #f9edcb 0%, #f3dfac 48%, #ecd098 100%);
+  border: 1px solid rgba(197, 158, 87, 0.32);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.summary-title { font-size: 26px; color: #574526; letter-spacing: 1px; }
+.summary-sub { margin-top: 8px; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 13px; color: #8f7649; }
+
+.summary-stats { display: flex; gap: 10px; flex: 0 0 auto; }
+
+.s-stat {
+  width: 88px;
+  padding: 9px 0 11px;
+  border-radius: 16px;
+  text-align: center;
+  background: rgba(255, 252, 240, 0.7);
+  border: 1px solid rgba(181, 146, 80, 0.3);
+}
+
+.s-stat b { display: block; font-size: 26px; line-height: 1.1; color: #5c4a2c; }
+.s-stat span { display: block; margin-top: 4px; font-size: 12px; color: #8d7550; }
+.s-stat.blue { background: linear-gradient(180deg, #eef5fc, #dbe9f7); border-color: rgba(111, 159, 216, 0.4); }
+.s-stat.blue b { color: #4f7cab; }
+.s-stat.purple { background: linear-gradient(180deg, #f7eefc, #ebdcf5); border-color: rgba(176, 111, 208, 0.38); }
+.s-stat.purple b { color: #9058ae; }
+.s-stat.gold { background: linear-gradient(180deg, #fdf6de, #f7e7b8); border-color: rgba(199, 152, 55, 0.42); }
+.s-stat.gold b { color: #ad7c1d; }
+
+/* 品级分区 */
+.grade-section {
+  margin-top: 16px;
+  padding: 17px 20px 19px;
+  border-radius: 22px;
+  background: rgba(255, 253, 244, 0.9);
+  border: 1px solid var(--line);
+  box-shadow: 0 8px 22px rgba(150, 118, 55, 0.07);
+}
+
+.grade-head { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+
+.grade-badge {
+  flex: 0 0 auto;
+  padding: 4px 18px 5px;
+  border-radius: 999px;
+  font-size: 18px;
+  letter-spacing: 3px;
+  color: #fffdf7;
+  text-shadow: 0 1px 2px rgba(80, 60, 20, 0.18);
+}
+
+.grade-section.blue .grade-badge { background: linear-gradient(180deg, #85aede, #5d8cbf); }
+.grade-section.purple .grade-badge { background: linear-gradient(180deg, #bd85da, #9858b8); }
+.grade-section.gold .grade-badge { background: linear-gradient(180deg, #e3ba54, #c6952b); }
+
+.grade-count { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 13px; color: #97815d; }
+
+.grade-line { flex: 1 1 auto; height: 1px; background: repeating-linear-gradient(90deg, rgba(178, 143, 82, 0.35) 0 6px, transparent 6px 12px); }
+
+.grade-tip { flex: 0 0 auto; font-size: 11px; letter-spacing: 1px; color: #b6a282; }
+
+/* 料理名 */
+.chips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 9px; }
+
+.chip {
+  padding: 8px 10px 7px 12px;
+  border-radius: 12px;
+  background: #fffdf7;
+  border: 1px solid rgba(178, 143, 82, 0.2);
+  border-left: 3px solid var(--cat-simple);
+  box-shadow: 0 2px 6px rgba(150, 118, 55, 0.05);
+}
+
+.chip.signature { border-left-color: var(--cat-signature); }
+.chip.banquet { border-left-color: var(--cat-banquet); }
+
+.chip-name {
+  display: block;
+  font-size: 15px;
+  color: #574526;
+  line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.chip-sub {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 4px;
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 10px;
+  color: #a89472;
+}
+
+.chip-cat { color: var(--cat-simple); }
+.chip.signature .chip-cat { color: var(--cat-signature); }
+.chip.banquet .chip-cat { color: var(--cat-banquet); }
+.chip-dot { width: 3px; height: 3px; border-radius: 50%; background: #cdbb9b; }
+.chip-tag {
+  margin-left: auto;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-style: normal;
+  font-size: 10px;
+  color: #a1793a;
+  background: #f8eccb;
+  border: 1px solid rgba(196, 158, 88, 0.4);
+}
+
+/* 页脚 */
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 18px;
+  padding: 0 6px;
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 12px;
+  color: #a89472;
+}
+
+.footer-left { display: flex; align-items: center; gap: 7px; }
+.footer-dot { width: 6px; height: 6px; border-radius: 50%; background: #d9ac52; }

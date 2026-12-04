@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>星布谷地 · 菜谱详情</title>
+  <link rel="stylesheet" href="{{pluResPath}}recipe/recipe-detail.css">
+</head>
+<body>
+<div class="page">
+  <div class="container" id="container">
+    <div class="bg-layer"></div>
+
+    <header class="topbar">
+      <div class="brand">
+        <img class="brand-icon" src="{{pluResPath}}img/app-icon.png" alt="">
+        <div class="brand-text">
+          <div class="brand-title">星布谷地 · 菜谱图鉴</div>
+          <div class="brand-sub">PETIT PLANET · RECIPE DETAIL</div>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <span class="pill">{{categoryName}}</span>
+        <span class="updated">{{updatedText}}</span>
+      </div>
+    </header>
+
+    <section class="hero grade-{{gradeColor}}">
+      <div class="hero-deco star-a">✦</div>
+      <div class="hero-deco star-b">✦</div>
+      <div class="hero-deco ring"></div>
+      <div class="hero-top">
+        <span class="grade-badge">{{gradeName}}品级</span>
+        <span class="cat-badge">{{categoryName}}</span>
+        {{if special}}<span class="shijin-badge">什锦系列</span>{{/if}}
+      </div>
+      <div class="dish-name">{{name}}</div>
+      <div class="dish-sub">一份热腾腾的星球料理，分享给同行的友邻吧</div>
+    </section>
+
+    <section class="stats">
+      <div class="stat">
+        <div class="stat-label">恢复体力</div>
+        <div class="stat-value stamina">{{stamina}}<span class="unit">点</span></div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">所需厨具</div>
+        <div class="stat-value">{{cookware || '—'}}</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">食材数量</div>
+        <div class="stat-value">{{ingredients.length}}<span class="unit">样</span></div>
+      </div>
+    </section>
+
+    <section class="card ingredients-card">
+      <div class="card-head">
+        <span class="card-title">所需食材</span>
+        <span class="card-sub">圆点颜色代表攻略图中的食材品质等级</span>
+      </div>
+      <div class="ingredients count-{{ingredients.length}}">
+        {{each ingredients ing}}
+        <div class="ingredient {{ing.quality}}">
+          <span class="ing-dot" style="background: {{ing.qualityHex}}"></span>
+          <span class="ing-name">{{ing.name}}</span>
+          {{if ing.showQuality}}<span class="ing-quality">{{ing.qualityName}}品质</span>{{/if}}
+        </div>
+        {{/each}}
+      </div>
+    </section>
+
+    <section class="card effect-card">
+      <div class="card-head">
+        <span class="card-title">特殊效果</span>
+        <span class="card-sub">概率触发，初次完成必定触发</span>
+      </div>
+      {{if effect}}
+      <div class="effect">
+        <div class="effect-icon">✦</div>
+        <div class="effect-main">
+          <div class="effect-name">{{effect.skill}}<span class="effect-tier">{{effect.tierText}}</span></div>
+          <div class="effect-desc">{{effect.desc}}</div>
+        </div>
+        <div class="effect-value">{{effect.value}}</div>
+      </div>
+      {{else if special}}
+      <div class="effect random">
+        <div class="effect-icon">✦</div>
+        <div class="effect-main">
+          <div class="effect-name">特殊效果随机出现</div>
+          <div class="effect-desc">使用自由烹饪模式制作，出锅时随机获得一种特殊效果</div>
+        </div>
+      </div>
+      {{else}}
+      <div class="effect none">
+        <div class="effect-icon">·</div>
+        <div class="effect-main">
+          <div class="effect-name">无特殊效果</div>
+          <div class="effect-desc">这道料理只提供体力恢复</div>
+        </div>
+      </div>
+      {{/if}}
+    </section>
+
+    {{if specialNote}}
+    <section class="note-card">
+      <span class="note-label">什锦提示</span>
+      <span class="note-text">{{specialNote}}</span>
+    </section>
+    {{/if}}
+
+    <footer class="footer">
+      <div class="footer-left"><span class="footer-dot"></span>数据来自 {{source}}</div>
+      <div class="footer-right">发送 ^菜谱 查看全部料理 · {{@copyright}}</div>
+    </footer>
+  </div>
+</div>
+</body>
+</html>

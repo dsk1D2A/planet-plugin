@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>星布谷地 · 菜谱</title>
+  <link rel="stylesheet" href="{{pluResPath}}recipe/recipe-list.css">
+</head>
+<body>
+<div class="page">
+  <div class="container" id="container">
+    <div class="bg-layer"></div>
+
+    <header class="topbar">
+      <div class="brand">
+        <img class="brand-icon" src="{{pluResPath}}img/app-icon.png" alt="">
+        <div class="brand-text">
+          <div class="brand-title">星布谷地 · 菜谱</div>
+          <div class="brand-sub">PETIT PLANET · RECIPE BOOK</div>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <span class="pill">共 {{allTotal}} 道料理</span>
+        <span class="updated">{{updatedText}}</span>
+      </div>
+    </header>
+
+    <section class="summary">
+      <div class="summary-main">
+        <div class="summary-title">{{if filterLabel}}筛选：{{filterLabel}}{{else}}按品级整理的全部料理{{/if}}</div>
+        <div class="summary-sub">
+          {{if filterLabel}}命中 {{total}} 道{{else}}简单菜 / 招牌菜 / 宴客菜 · 点击 ^料理名 查看食材与效果{{/if}}
+        </div>
+      </div>
+      <div class="summary-stats">
+        {{each grades grade}}
+        <div class="s-stat {{grade.color}}">
+          <b>{{grade.count}}</b>
+          <span>{{grade.name}}</span>
+        </div>
+        {{/each}}
+      </div>
+    </section>
+
+    {{each grades grade}}
+    <section class="grade-section {{grade.color}}">
+      <div class="grade-head">
+        <span class="grade-badge">{{grade.name}}</span>
+        <span class="grade-count">{{grade.count}} 道</span>
+        <span class="grade-line"></span>
+        <span class="grade-tip">{{if grade.color === 'blue'}}家常小菜{{else if grade.color === 'purple'}}珍稀料理{{else}}梦幻盛宴{{/if}}</span>
+      </div>
+      <div class="chips">
+        {{each grade.items item}}
+        <div class="chip {{item.catClass}}{{if item.special}} special{{/if}}">
+          <span class="chip-name">{{item.name}}</span>
+          <span class="chip-sub">
+            <span class="chip-cat">{{item.categoryName}}</span>
+            <span class="chip-dot"></span>
+            <span class="chip-stamina">{{item.stamina}} 体力</span>
+            {{if item.special}}<i class="chip-tag">什锦</i>{{/if}}
+          </span>
+        </div>
+        {{/each}}
+      </div>
+    </section>
+    {{/each}}
+
+    <footer class="footer">
+      <div class="footer-left"><span class="footer-dot"></span>数据来自 {{source}}</div>
+      <div class="footer-right">{{@copyright}}</div>
+    </footer>
+  </div>
+</div>
+</body>
+</html>

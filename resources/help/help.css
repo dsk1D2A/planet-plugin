@@ -1,0 +1,278 @@
+/* 星布谷地 · 指令说明 */
+@font-face {
+  font-family: "HY-YuanLongHei";
+  src: url("../fonts/HY-YuanLongHei-75W.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --ink: #5b4a32;
+  --ink-2: #8b7757;
+  --ink-3: #b4a184;
+  --cream: #fffdf4;
+  --gold: #e7c46b;
+  --line: rgba(178, 143, 82, 0.22);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  width: 960px;
+  background: transparent;
+  color: var(--ink);
+  font-family: "HY-YuanLongHei", "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  width: 960px;
+  padding: 18px;
+  background: linear-gradient(180deg, #f8eecd 0%, #f5e8c6 46%, #f2e3bd 100%);
+}
+
+.container {
+  position: relative;
+  width: 924px;
+  padding: 26px 30px 22px;
+  border-radius: 26px;
+  overflow: hidden;
+  background-color: #fbf5e4;
+  background-image: url("../img/page-repeat.png");
+  background-repeat: repeat;
+  background-size: 480px auto;
+  box-shadow: 0 10px 30px rgba(140, 109, 51, 0.12);
+}
+
+.bg-layer {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(120% 70% at 50% -10%, rgba(255, 248, 222, 0.95) 0%, rgba(255, 248, 222, 0) 60%),
+    linear-gradient(180deg, rgba(251, 245, 228, 0.32) 0%, rgba(251, 245, 228, 0.72) 100%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.container > *:not(.bg-layer) { position: relative; z-index: 1; }
+
+/* 顶部 */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.brand { display: flex; align-items: center; gap: 14px; }
+
+.brand-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 18px;
+  box-shadow: 0 6px 16px rgba(150, 118, 55, 0.22);
+}
+
+.brand-title { font-size: 28px; letter-spacing: 2px; color: #5c4a2f; line-height: 1.15; }
+.brand-sub {
+  margin-top: 4px;
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #a38d68;
+  font-weight: 600;
+}
+
+.topbar-right { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+
+.pill {
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #7b6234;
+  background: #f6e2ac;
+  border: 1px solid rgba(190, 155, 92, 0.5);
+}
+
+.updated { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 12px; color: #a9926b; }
+
+/* 前缀约定 */
+.prefix-card {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 15px 22px;
+  border-radius: 20px;
+  background: linear-gradient(120deg, #f9edcb 0%, #f3dfac 55%, #ecd098 100%);
+  border: 1px solid rgba(197, 158, 87, 0.32);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.prefix-label { flex: 0 0 auto; font-size: 15px; letter-spacing: 2px; color: #7c6337; }
+
+.prefix-items { display: flex; align-items: center; gap: 26px; }
+
+.prefix-item { display: flex; align-items: center; gap: 9px; }
+
+.key-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #fffdf7;
+  text-shadow: 0 1px 2px rgba(80, 60, 20, 0.22);
+}
+
+.key-badge.star { background: linear-gradient(180deg, #e3ba54, #c6952b); }
+.key-badge.hash { background: linear-gradient(180deg, #85aede, #5d8cbf); }
+
+.prefix-text { font-size: 13px; color: #7c6337; }
+
+.prefix-tip { margin-left: auto; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 12px; color: #94794b; }
+.prefix-tip b { color: #b07c1f; }
+
+/* 功能卡片 */
+.cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 16px; }
+
+.card {
+  padding: 16px 18px 15px;
+  border-radius: 20px;
+  background: rgba(255, 253, 244, 0.92);
+  border: 1px solid var(--line);
+  box-shadow: 0 8px 22px rgba(150, 118, 55, 0.07);
+}
+
+.card-head { display: flex; align-items: center; gap: 11px; }
+
+.card-icon {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 auto;
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  color: #fffdf7;
+  text-shadow: 0 1px 2px rgba(80, 60, 20, 0.2);
+  box-shadow: 0 4px 10px rgba(150, 118, 55, 0.16);
+}
+
+.card-icon.blue { background: linear-gradient(180deg, #85aede, #5d8cbf); }
+.card-icon.green { background: linear-gradient(180deg, #9cc48a, #6f9b52); }
+.card-icon.gold { background: linear-gradient(180deg, #e3ba54, #c6952b); }
+.card-icon.rose { background: linear-gradient(180deg, #d294ab, #b06a86); }
+
+.card-title { font-size: 19px; letter-spacing: 1px; color: #574526; }
+.card-sub { margin-top: 3px; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 11px; color: #a89472; }
+
+.rows { margin-top: 9px; }
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: 1px dashed rgba(178, 143, 82, 0.28);
+}
+
+.row:last-child { border-bottom: none; padding-bottom: 2px; }
+
+.cmd {
+  flex: 0 0 auto;
+  min-width: 118px;
+  padding: 4px 9px;
+  border-radius: 8px;
+  font-family: "Consolas", "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 13px;
+  color: #7a5f2c;
+  background: #f8ecc9;
+  border: 1px solid rgba(196, 158, 88, 0.38);
+  white-space: nowrap;
+}
+
+.desc { flex: 1 1 auto; font-size: 12.5px; color: #8a744c; line-height: 1.4; }
+
+.card-note {
+  margin-top: 10px;
+  padding: 8px 11px;
+  border-radius: 10px;
+  background: rgba(246, 232, 196, 0.42);
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 11.5px;
+  line-height: 1.6;
+  color: #94794b;
+}
+
+.note-list {
+  margin-top: 10px;
+  padding: 9px 12px 9px 28px;
+  border-radius: 10px;
+  background: rgba(246, 232, 196, 0.42);
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 11.5px;
+  line-height: 1.65;
+  color: #94794b;
+}
+
+.note-list li { margin: 1px 0; }
+.note-list li::marker { color: #c99b3f; }
+
+/* 上手三步 */
+.steps {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 16px;
+  padding: 14px 20px;
+  border-radius: 18px;
+  background: rgba(255, 253, 244, 0.9);
+  border: 1px solid var(--line);
+}
+
+.steps-title { flex: 0 0 auto; font-size: 15px; letter-spacing: 2px; color: #7c6337; }
+
+.step-list { flex: 1 1 auto; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+
+.step { display: flex; align-items: center; gap: 9px; }
+
+.step-num {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fffdf7;
+  background: linear-gradient(180deg, #e3ba54, #c6952b);
+}
+
+.step-text b { display: block; font-size: 12.5px; font-weight: 400; color: #7a5f2c; }
+.step-text span { display: block; margin-top: 2px; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 10.5px; color: #a89472; }
+
+.step-arrow { font-size: 18px; color: #c9b283; }
+
+/* 页脚 */
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+  padding: 0 6px;
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 11.5px;
+  color: #a89472;
+}
+
+.footer-left { display: flex; align-items: center; gap: 7px; }
+.footer-dot { width: 6px; height: 6px; border-radius: 50%; background: #d9ac52; }

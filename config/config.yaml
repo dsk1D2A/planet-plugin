@@ -1,0 +1,27 @@
+# 星布谷地插件配置
+# 修改后无需重启，下一次指令自动生效
+
+# 总开关
+enable: true
+
+# 面板冷却（秒），0 为不限制
+panelCD: 20
+
+# 面板数据缓存（秒）
+panelCacheTTL: 180
+
+# Cookie -> 星球角色 缓存（秒），默认 6 小时
+roleCacheTTL: 21600
+
+# 群友列表整体缓存（秒）
+groupCacheTTL: 300
+
+# 群友列表最多处理成员数（超大群限制）
+groupMax: 150
+
+# 是否附带按钮
+showButtons: true
+
+# 群友列表使用权限：all（所有人）/ admin（群管理）/ master（仅主人）
+# 注意：群友列表会公开“已绑定 Cookie 成员的游戏 UID”，请按需收紧权限
+groupUidPermission: all

@@ -1,0 +1,2869 @@
+{
+ "source": "星布谷地三测菜谱 · 雪菜-打工版 2026.9.25",
+ "title": "星布谷地菜谱",
+ "version": "2026.9.25",
+ "updatedAt": "2026-12-04 15:21:35",
+ "counts": {
+  "common": 44,
+  "rare": 33,
+  "epic": 16
+ },
+ "categories": [
+  {
+   "id": "simple",
+   "name": "简单菜"
+  },
+  {
+   "id": "signature",
+   "name": "招牌菜"
+  },
+  {
+   "id": "banquet",
+   "name": "宴客菜"
+  }
+ ],
+ "grades": [
+  {
+   "id": "common",
+   "name": "家常",
+   "color": "blue",
+   "hex": "#6f9fd8",
+   "order": 1
+  },
+  {
+   "id": "rare",
+   "name": "珍稀",
+   "color": "purple",
+   "hex": "#b06fd0",
+   "order": 2
+  },
+  {
+   "id": "epic",
+   "name": "梦幻",
+   "color": "gold",
+   "hex": "#dcae3a",
+   "order": 3
+  }
+ ],
+ "qualities": [
+  {
+   "id": "normal",
+   "name": "普通",
+   "hex": "#f6f4ee",
+   "order": 0
+  },
+  {
+   "id": "blue",
+   "name": "蓝",
+   "hex": "#a8d0f8",
+   "order": 1
+  },
+  {
+   "id": "purple",
+   "name": "紫",
+   "hex": "#d878f8",
+   "order": 2
+  },
+  {
+   "id": "gold",
+   "name": "金",
+   "hex": "#f8e818",
+   "order": 3
+  }
+ ],
+ "shijin": {
+  "note": "什锦系列菜品不能通过菜谱完成，必须使用自由烹饪模式，同时需要注意不能和简单菜的食材、品质、厨具组合完全相同",
+  "effectNote": "什锦系列菜 特殊效果会随机出现"
+ },
+ "notes": [
+  "特殊效果是概率触发，不是100%，初次完成必定触发，后续随机；",
+  "肉、蛋、奶三样基础食材在格连商店处购买；",
+  "格子颜色代表食材品质等级，名字里的颜色代表食材的外观颜色；标红表示攻略发布当天暂时拿不到；",
+  "水果、鲜花、鱼、海鲜、谷物、蔬菜分别对应左侧六大类，只写了类别名就代表这一类所有食材都能用；",
+  "绿色水果=甜瓜，绿色蔬菜不包括竹笋（米哈游这么写的，不关我事）；",
+  "包里有锅里无，看看是不是有毒（好押韵）；",
+  "秘制菜包括任务、活动、友邻赠送获取食谱，只能食谱解锁，所以攻略不放入；",
+  "有错误或遗漏请联系B站：雪菜-打工版",
+  "还没想到"
+ ],
+ "recipes": [
+  {
+   "id": "simple-01",
+   "name": "馥郁瓜果茶",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "水果",
+     "quality": "normal"
+    },
+    {
+     "name": "水果",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 30,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-02",
+   "name": "和煦花果茶",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "水果/鲜花",
+     "quality": "normal"
+    },
+    {
+     "name": "鲜花",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 30,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-03",
+   "name": "菌菇汤",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "蘑菇",
+     "quality": "normal"
+    },
+    {
+     "name": "蘑菇",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 30,
+   "effect": null,
+   "special": false,
+   "aliases": [
+    "蘑菇汤"
+   ]
+  },
+  {
+   "id": "simple-04",
+   "name": "炽汁多果烤串",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "水果",
+     "quality": "normal"
+    },
+    {
+     "name": "水果",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 30,
+   "effect": null,
+   "special": false,
+   "aliases": [
+    "枫汁多果烤串"
+   ]
+  },
+  {
+   "id": "simple-05",
+   "name": "绚烂果汁",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "水果",
+     "quality": "normal"
+    },
+    {
+     "name": "水果",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "榨汁机",
+   "stamina": 30,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-06",
+   "name": "恬恬莓米酿",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "水果",
+     "quality": "normal"
+    },
+    {
+     "name": "谷物",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "榨汁机",
+   "stamina": 35,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-07",
+   "name": "甘蔬米酪",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "水稻",
+     "quality": "normal"
+    },
+    {
+     "name": "蔬菜",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "榨汁机",
+   "stamina": 35,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-08",
+   "name": "青蔬果汁",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "水果",
+     "quality": "normal"
+    },
+    {
+     "name": "蔬菜",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "榨汁机",
+   "stamina": 35,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-09",
+   "name": "麦烘蛋糕",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "谷物?",
+     "quality": "normal"
+    },
+    {
+     "name": "蛋",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 35,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-10",
+   "name": "烤米布丁",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "水稻",
+     "quality": "normal"
+    },
+    {
+     "name": "水稻",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 35,
+   "effect": {
+    "raw": "大力敲伐一阶（快速伐木敲矿）6次",
+    "skill": "大力敲伐",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "快速伐木敲矿",
+    "value": "6次"
+   },
+   "special": false
+  },
+  {
+   "id": "simple-11",
+   "name": "时鱼汤",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "鱼",
+     "quality": "normal"
+    },
+    {
+     "name": "鱼",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 40,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-12",
+   "name": "乡野粥",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "蔬菜",
+     "quality": "normal"
+    },
+    {
+     "name": "谷物",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 40,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-13",
+   "name": "靓仔鱼虾汤",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "海鱼",
+     "quality": "normal"
+    },
+    {
+     "name": "虾",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 40,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-14",
+   "name": "菌菇鲜鱼羹",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "蘑菇",
+     "quality": "normal"
+    },
+    {
+     "name": "鱼",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 40,
+   "effect": null,
+   "special": false,
+   "aliases": [
+    "蘑菇鲜鱼羹"
+   ]
+  },
+  {
+   "id": "simple-15",
+   "name": "暖暖阳汤面",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "小麦",
+     "quality": "normal"
+    },
+    {
+     "name": "小麦",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 40,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-16",
+   "name": "乡蔬小麦面",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "小麦",
+     "quality": "normal"
+    },
+    {
+     "name": "蔬菜",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 40,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-17",
+   "name": "海胆龙虾汤",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "海胆",
+     "quality": "normal"
+    },
+    {
+     "name": "龙虾",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 40,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-18",
+   "name": "番茄龙虾汤",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "番茄",
+     "quality": "normal"
+    },
+    {
+     "name": "龙虾",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 40,
+   "effect": {
+    "raw": "大力播洒一阶（9格浇水）10秒",
+    "skill": "大力播洒",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "9格浇水",
+    "value": "10秒"
+   },
+   "special": false
+  },
+  {
+   "id": "simple-19",
+   "name": "炒鲜蔬",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "蔬菜",
+     "quality": "normal"
+    },
+    {
+     "name": "蔬菜",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 40,
+   "effect": {
+    "raw": "大力播洒一阶（9格浇水）10秒",
+    "skill": "大力播洒",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "9格浇水",
+    "value": "10秒"
+   },
+   "special": false
+  },
+  {
+   "id": "simple-20",
+   "name": "谷物粥",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "谷物",
+     "quality": "normal"
+    },
+    {
+     "name": "谷物",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 40,
+   "effect": {
+    "raw": "大力敲伐一阶（快速伐木敲矿）6次",
+    "skill": "大力敲伐",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "快速伐木敲矿",
+    "value": "6次"
+   },
+   "special": false
+  },
+  {
+   "id": "simple-21",
+   "name": "蘑菇果蔬烤串",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "蘑菇",
+     "quality": "normal"
+    },
+    {
+     "name": "蔬菜",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 40,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-22",
+   "name": "蒸海鲜",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "海鲜",
+     "quality": "normal"
+    },
+    {
+     "name": "海鲜",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 45,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-23",
+   "name": "海鲜粥",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "海鲜",
+     "quality": "normal"
+    },
+    {
+     "name": "谷物",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 45,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-24",
+   "name": "拾贝粥",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "贝",
+     "quality": "normal"
+    },
+    {
+     "name": "谷物",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 45,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-25",
+   "name": "汤汁番茄鱼",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "番茄",
+     "quality": "normal"
+    },
+    {
+     "name": "河鱼",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 45,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-26",
+   "name": "炒蟹贝",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "蟹",
+     "quality": "normal"
+    },
+    {
+     "name": "贝",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 45,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-27",
+   "name": "果酥烤鱼",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "水果",
+     "quality": "normal"
+    },
+    {
+     "name": "海鱼",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 45,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-28",
+   "name": "菠香烤鱼串",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "鱼",
+     "quality": "normal"
+    },
+    {
+     "name": "菠萝",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 45,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-29",
+   "name": "鱼香焗饭",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "鱼",
+     "quality": "normal"
+    },
+    {
+     "name": "谷物",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 45,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-30",
+   "name": "蔬风烤鱼",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "河鱼",
+     "quality": "normal"
+    },
+    {
+     "name": "蔬菜",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 45,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "simple-31",
+   "name": "胡萝卜炖肉",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "胡萝卜",
+     "quality": "purple"
+    },
+    {
+     "name": "肉",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 50,
+   "effect": {
+    "raw": "大力敲伐一阶（快速伐木敲矿）6次",
+    "skill": "大力敲伐",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "快速伐木敲矿",
+    "value": "6次"
+   },
+   "special": false
+  },
+  {
+   "id": "simple-32",
+   "name": "四时蔬果汤",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "水果",
+     "quality": "purple"
+    },
+    {
+     "name": "蔬菜",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 50,
+   "effect": {
+    "raw": "快速翻土一阶（种地加速）40秒",
+    "skill": "快速翻土",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "种地加速",
+    "value": "40秒"
+   },
+   "special": false
+  },
+  {
+   "id": "simple-33",
+   "name": "绵绵麦奶",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "谷物",
+     "quality": "purple"
+    },
+    {
+     "name": "奶",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "榨汁机",
+   "stamina": 50,
+   "effect": {
+    "raw": "快速翻土一阶（种地加速）40秒",
+    "skill": "快速翻土",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "种地加速",
+    "value": "40秒"
+   },
+   "special": false
+  },
+  {
+   "id": "simple-34",
+   "name": "沁凉水果面",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "小麦",
+     "quality": "purple"
+    },
+    {
+     "name": "水果",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 60,
+   "effect": {
+    "raw": "大力播洒一阶（9格浇水）10秒",
+    "skill": "大力播洒",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "9格浇水",
+    "value": "10秒"
+   },
+   "special": false
+  },
+  {
+   "id": "simple-35",
+   "name": "果香鱼盏",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "鱼",
+     "quality": "purple"
+    },
+    {
+     "name": "水果",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 70,
+   "effect": {
+    "raw": "钓鱼之力一阶（放宽判定）25秒",
+    "skill": "钓鱼之力",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "放宽判定",
+    "value": "25秒"
+   },
+   "special": false
+  },
+  {
+   "id": "simple-36",
+   "name": "海炝焗饭",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "海鲜",
+     "quality": "purple"
+    },
+    {
+     "name": "谷物",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 70,
+   "effect": {
+    "raw": "轻盈潜行一阶（潜行）25秒",
+    "skill": "轻盈潜行",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "潜行",
+    "value": "25秒"
+   },
+   "special": false,
+   "aliases": [
+    "海烩焗饭"
+   ]
+  },
+  {
+   "id": "simple-37",
+   "name": "海鲜大辅面",
+   "category": "simple",
+   "categoryName": "简单菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "海鲜",
+     "quality": "purple"
+    },
+    {
+     "name": "小麦",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 70,
+   "effect": {
+    "raw": "轻盈潜行一阶（潜行）25秒",
+    "skill": "轻盈潜行",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "潜行",
+    "value": "25秒"
+   },
+   "special": false,
+   "aliases": [
+    "海鲜大桶面",
+    "海鲜大铺面"
+   ]
+  },
+  {
+   "id": "signature-01",
+   "name": "塔法果一杯",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "仙人掌果",
+     "quality": "normal"
+    },
+    {
+     "name": "牛油果",
+     "quality": "normal"
+    },
+    {
+     "name": "芒果",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "榨汁机",
+   "stamina": 40,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "signature-02",
+   "name": "甜瓜花茶",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "甜瓜",
+     "quality": "normal"
+    },
+    {
+     "name": "甜瓜",
+     "quality": "normal"
+    },
+    {
+     "name": "鲜花",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 40,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "signature-03",
+   "name": "禾夏米麦奶",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "小麦",
+     "quality": "normal"
+    },
+    {
+     "name": "水稻",
+     "quality": "normal"
+    },
+    {
+     "name": "奶",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "榨汁机",
+   "stamina": 45,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "signature-04",
+   "name": "禾夏果米酿",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "水稻",
+     "quality": "normal"
+    },
+    {
+     "name": "苹果",
+     "quality": "normal"
+    },
+    {
+     "name": "李子",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "榨汁机",
+   "stamina": 50,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "signature-05",
+   "name": "多彩萃蔬汁",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "红色水果",
+     "quality": "normal"
+    },
+    {
+     "name": "黄色水果",
+     "quality": "normal"
+    },
+    {
+     "name": "绿色蔬菜",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "榨汁机",
+   "stamina": 50,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "signature-06",
+   "name": "草莓奶蛋糕",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "奶",
+     "quality": "normal"
+    },
+    {
+     "name": "草莓",
+     "quality": "normal"
+    },
+    {
+     "name": "小麦",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 50,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "signature-07",
+   "name": "香米糕",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "谷物",
+     "quality": "normal"
+    },
+    {
+     "name": "水稻",
+     "quality": "normal"
+    },
+    {
+     "name": "奶",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 50,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "signature-08",
+   "name": "果蔬沙拉",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "黄色水果",
+     "quality": "normal"
+    },
+    {
+     "name": "绿色水果",
+     "quality": "normal"
+    },
+    {
+     "name": "红色水果",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 60,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "signature-09",
+   "name": "番茄炸鱼披萨",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "番茄",
+     "quality": "normal"
+    },
+    {
+     "name": "鱼",
+     "quality": "normal"
+    },
+    {
+     "name": "小麦",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 60,
+   "effect": {
+    "raw": "钓鱼之力一阶（放宽判定）25秒",
+    "skill": "钓鱼之力",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "放宽判定",
+    "value": "25秒"
+   },
+   "special": false
+  },
+  {
+   "id": "signature-10",
+   "name": "田园蔬烩披萨",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "蘑菇",
+     "quality": "normal"
+    },
+    {
+     "name": "黄瓜",
+     "quality": "normal"
+    },
+    {
+     "name": "小麦",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 60,
+   "effect": {
+    "raw": "快速翻土一阶（种地加速）40秒",
+    "skill": "快速翻土",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "种地加速",
+    "value": "40秒"
+   },
+   "special": false
+  },
+  {
+   "id": "signature-11",
+   "name": "蒜香流心奶面包",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "大蒜",
+     "quality": "purple"
+    },
+    {
+     "name": "谷物",
+     "quality": "normal"
+    },
+    {
+     "name": "奶",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 50,
+   "effect": {
+    "raw": "快速翻土二阶（种地加速）70秒",
+    "skill": "快速翻土",
+    "tier": 2,
+    "tierText": "二阶",
+    "desc": "种地加速",
+    "value": "70秒"
+   },
+   "special": false
+  },
+  {
+   "id": "signature-12",
+   "name": "漫香果麦奶",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "水果",
+     "quality": "purple"
+    },
+    {
+     "name": "小麦",
+     "quality": "normal"
+    },
+    {
+     "name": "奶",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "榨汁机",
+   "stamina": 60,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "signature-13",
+   "name": "花香蜜瓜派",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "甜瓜",
+     "quality": "purple"
+    },
+    {
+     "name": "小麦",
+     "quality": "normal"
+    },
+    {
+     "name": "鲜花",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 70,
+   "effect": {
+    "raw": "大力播洒一阶（9格浇水）10秒",
+    "skill": "大力播洒",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "9格浇水",
+    "value": "10秒"
+   },
+   "special": false
+  },
+  {
+   "id": "signature-14",
+   "name": "满满大蔬烩",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "玉米",
+     "quality": "purple"
+    },
+    {
+     "name": "蘑菇",
+     "quality": "normal"
+    },
+    {
+     "name": "蔬菜",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 70,
+   "effect": {
+    "raw": "快速翻土一阶（种地加速）40秒",
+    "skill": "快速翻土",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "种地加速",
+    "value": "40秒"
+   },
+   "special": false
+  },
+  {
+   "id": "signature-15",
+   "name": "番笋红宋汤",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "番茄",
+     "quality": "purple"
+    },
+    {
+     "name": "竹笋",
+     "quality": "normal"
+    },
+    {
+     "name": "土豆",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 70,
+   "effect": {
+    "raw": "快速翻土一阶（种地加速）40秒",
+    "skill": "快速翻土",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "种地加速",
+    "value": "40秒"
+   },
+   "special": false,
+   "aliases": [
+    "番茄红宋汤"
+   ]
+  },
+  {
+   "id": "signature-16",
+   "name": "刺锅海胆蒸蛋",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "海胆",
+     "quality": "purple"
+    },
+    {
+     "name": "螃蟹",
+     "quality": "normal"
+    },
+    {
+     "name": "蛋",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 70,
+   "effect": {
+    "raw": "轻盈潜行一阶（潜行）25秒",
+    "skill": "轻盈潜行",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "潜行",
+    "value": "25秒"
+   },
+   "special": false
+  },
+  {
+   "id": "signature-17",
+   "name": "茄茄擂辣饭",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "茄子",
+     "quality": "purple"
+    },
+    {
+     "name": "辣椒",
+     "quality": "normal"
+    },
+    {
+     "name": "水稻",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 70,
+   "effect": {
+    "raw": "大力播洒一阶（9格浇水）10秒",
+    "skill": "大力播洒",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "9格浇水",
+    "value": "10秒"
+   },
+   "special": false,
+   "aliases": [
+    "茄茄擂椒饭"
+   ]
+  },
+  {
+   "id": "signature-18",
+   "name": "海岸风情烤串",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "海鲜",
+     "quality": "purple"
+    },
+    {
+     "name": "水果",
+     "quality": "normal"
+    },
+    {
+     "name": "肉",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 70,
+   "effect": {
+    "raw": "轻盈潜行一阶（潜行）25秒",
+    "skill": "轻盈潜行",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "潜行",
+    "value": "25秒"
+   },
+   "special": false
+  },
+  {
+   "id": "signature-19",
+   "name": "珍蔬麦饮",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "蔬菜",
+     "quality": "purple"
+    },
+    {
+     "name": "小麦",
+     "quality": "normal"
+    },
+    {
+     "name": "小麦",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "榨汁机",
+   "stamina": 70,
+   "effect": {
+    "raw": "大力播洒一阶（9格浇水）10秒",
+    "skill": "大力播洒",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "9格浇水",
+    "value": "10秒"
+   },
+   "special": false
+  },
+  {
+   "id": "signature-20",
+   "name": "裹裹虾炸鱼",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "虾",
+     "quality": "purple"
+    },
+    {
+     "name": "鱼",
+     "quality": "normal"
+    },
+    {
+     "name": "谷物",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 80,
+   "effect": {
+    "raw": "钓鱼之力一阶（放宽判定）25秒",
+    "skill": "钓鱼之力",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "放宽判定",
+    "value": "25秒"
+   },
+   "special": false
+  },
+  {
+   "id": "signature-21",
+   "name": "珍蟹腌笃鲜",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "蟹",
+     "quality": "purple"
+    },
+    {
+     "name": "竹笋",
+     "quality": "normal"
+    },
+    {
+     "name": "竹笋",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 80,
+   "effect": {
+    "raw": "大力敲伐一阶（快速伐木敲矿）6次",
+    "skill": "大力敲伐",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "快速伐木敲矿",
+    "value": "6次"
+   },
+   "special": false
+  },
+  {
+   "id": "signature-22",
+   "name": "鲜笃鱼汤",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "鱼",
+     "quality": "purple"
+    },
+    {
+     "name": "竹笋",
+     "quality": "normal"
+    },
+    {
+     "name": "蔬菜",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 80,
+   "effect": {
+    "raw": "钓鱼之力一阶（放宽判定）25秒",
+    "skill": "钓鱼之力",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "放宽判定",
+    "value": "25秒"
+   },
+   "special": false
+  },
+  {
+   "id": "signature-23",
+   "name": "炙鱼烤虾贝",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "海鱼",
+     "quality": "purple"
+    },
+    {
+     "name": "虾",
+     "quality": "normal"
+    },
+    {
+     "name": "贝",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 80,
+   "effect": {
+    "raw": "钓鱼之力一阶（放宽判定）25秒",
+    "skill": "钓鱼之力",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "放宽判定",
+    "value": "25秒"
+   },
+   "special": false
+  },
+  {
+   "id": "signature-24",
+   "name": "晶彩蒸鱼饭",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "河鱼",
+     "quality": "purple"
+    },
+    {
+     "name": "水稻",
+     "quality": "normal"
+    },
+    {
+     "name": "蔬菜",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 90,
+   "effect": {
+    "raw": "钓鱼之力二阶（放宽判定）40秒",
+    "skill": "钓鱼之力",
+    "tier": 2,
+    "tierText": "二阶",
+    "desc": "放宽判定",
+    "value": "40秒"
+   },
+   "special": false
+  },
+  {
+   "id": "signature-25",
+   "name": "鱼蔬大拉面",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "小麦",
+     "quality": "purple"
+    },
+    {
+     "name": "鱼",
+     "quality": "normal"
+    },
+    {
+     "name": "蔬菜",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 90,
+   "effect": {
+    "raw": "快速翻土二阶（种地加速）70秒",
+    "skill": "快速翻土",
+    "tier": 2,
+    "tierText": "二阶",
+    "desc": "种地加速",
+    "value": "70秒"
+   },
+   "special": false
+  },
+  {
+   "id": "signature-26",
+   "name": "握鱼大手卷",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "水稻",
+     "quality": "purple"
+    },
+    {
+     "name": "海鱼",
+     "quality": "normal"
+    },
+    {
+     "name": "蔬菜",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 90,
+   "effect": {
+    "raw": "快速翻土二阶（种地加速）70秒",
+    "skill": "快速翻土",
+    "tier": 2,
+    "tierText": "二阶",
+    "desc": "种地加速",
+    "value": "70秒"
+   },
+   "special": false
+  },
+  {
+   "id": "signature-27",
+   "name": "辣龙虾过海",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "龙虾",
+     "quality": "purple"
+    },
+    {
+     "name": "辣椒",
+     "quality": "normal"
+    },
+    {
+     "name": "水果",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 90,
+   "effect": {
+    "raw": "轻盈潜行二阶（潜行）40秒",
+    "skill": "轻盈潜行",
+    "tier": 2,
+    "tierText": "二阶",
+    "desc": "潜行",
+    "value": "40秒"
+   },
+   "special": false
+  },
+  {
+   "id": "signature-28",
+   "name": "美味海风披萨",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "小麦",
+     "quality": "purple"
+    },
+    {
+     "name": "海鲜",
+     "quality": "normal"
+    },
+    {
+     "name": "蔬菜",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 110,
+   "effect": {
+    "raw": "快速翻土二阶（种地加速）70秒",
+    "skill": "快速翻土",
+    "tier": 2,
+    "tierText": "二阶",
+    "desc": "种地加速",
+    "value": "70秒"
+   },
+   "special": false
+  },
+  {
+   "id": "signature-29",
+   "name": "水果烤虾拼盘",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "epic",
+   "gradeName": "梦幻",
+   "gradeColor": "gold",
+   "ingredients": [
+    {
+     "name": "虾",
+     "quality": "purple"
+    },
+    {
+     "name": "虾",
+     "quality": "normal"
+    },
+    {
+     "name": "水果",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 120,
+   "effect": {
+    "raw": "轻盈潜行二阶（潜行）40秒",
+    "skill": "轻盈潜行",
+    "tier": 2,
+    "tierText": "二阶",
+    "desc": "潜行",
+    "value": "40秒"
+   },
+   "special": false
+  },
+  {
+   "id": "signature-30",
+   "name": "梦幻锦绣香蔬宴",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "epic",
+   "gradeName": "梦幻",
+   "gradeColor": "gold",
+   "ingredients": [
+    {
+     "name": "蔬菜",
+     "quality": "gold"
+    },
+    {
+     "name": "竹笋",
+     "quality": "normal"
+    },
+    {
+     "name": "鲜花",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 120,
+   "effect": {
+    "raw": "快速翻土二阶（种地加速）70秒",
+    "skill": "快速翻土",
+    "tier": 2,
+    "tierText": "二阶",
+    "desc": "种地加速",
+    "value": "70秒"
+   },
+   "special": false
+  },
+  {
+   "id": "signature-31",
+   "name": "梦幻三鲜过海鱼",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "epic",
+   "gradeName": "梦幻",
+   "gradeColor": "gold",
+   "ingredients": [
+    {
+     "name": "海鱼",
+     "quality": "gold"
+    },
+    {
+     "name": "蘑菇",
+     "quality": "normal"
+    },
+    {
+     "name": "番茄",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 130,
+   "effect": {
+    "raw": "钓鱼之力三阶（放宽判定）60秒",
+    "skill": "钓鱼之力",
+    "tier": 3,
+    "tierText": "三阶",
+    "desc": "放宽判定",
+    "value": "60秒"
+   },
+   "special": false
+  },
+  {
+   "id": "signature-32",
+   "name": "梦幻双色升鱼筵",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "epic",
+   "gradeName": "梦幻",
+   "gradeColor": "gold",
+   "ingredients": [
+    {
+     "name": "河鱼",
+     "quality": "gold"
+    },
+    {
+     "name": "绿色蔬菜",
+     "quality": "normal"
+    },
+    {
+     "name": "红色蔬菜",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 140,
+   "effect": {
+    "raw": "钓鱼之力三阶（放宽判定）60秒",
+    "skill": "钓鱼之力",
+    "tier": 3,
+    "tierText": "三阶",
+    "desc": "放宽判定",
+    "value": "60秒"
+   },
+   "special": false,
+   "aliases": [
+    "梦幻双色丼鱼筵"
+   ]
+  },
+  {
+   "id": "signature-33",
+   "name": "梦幻奇遇蒜龙虾",
+   "category": "signature",
+   "categoryName": "招牌菜",
+   "grade": "epic",
+   "gradeName": "梦幻",
+   "gradeColor": "gold",
+   "ingredients": [
+    {
+     "name": "龙虾",
+     "quality": "gold"
+    },
+    {
+     "name": "大蒜",
+     "quality": "normal"
+    },
+    {
+     "name": "蔬菜",
+     "quality": "normal"
+    },
+    {
+     "name": "贝",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 140,
+   "effect": {
+    "raw": "轻盈潜行三阶（潜行）60秒",
+    "skill": "轻盈潜行",
+    "tier": 3,
+    "tierText": "三阶",
+    "desc": "潜行",
+    "value": "60秒"
+   },
+   "special": false,
+   "aliases": [
+    "梦幻奇迹蒜龙虾"
+   ]
+  },
+  {
+   "id": "banquet-01",
+   "name": "年糕蔬菇面",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "小麦",
+     "quality": "normal"
+    },
+    {
+     "name": "水稻",
+     "quality": "normal"
+    },
+    {
+     "name": "蔬菜",
+     "quality": "normal"
+    },
+    {
+     "name": "蘑菇",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 80,
+   "effect": {
+    "raw": "大力敲伐一阶（快速伐木敲矿）6次",
+    "skill": "大力敲伐",
+    "tier": 1,
+    "tierText": "一阶",
+    "desc": "快速伐木敲矿",
+    "value": "6次"
+   },
+   "special": false,
+   "aliases": [
+    "年糕蔬菜面"
+   ]
+  },
+  {
+   "id": "banquet-02",
+   "name": "三色果米糕",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "水稻",
+     "quality": "purple"
+    },
+    {
+     "name": "绿色水果",
+     "quality": "normal"
+    },
+    {
+     "name": "红色水果",
+     "quality": "normal"
+    },
+    {
+     "name": "黄色水果",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 100,
+   "effect": {
+    "raw": "大力播洒二阶（9格浇水）20秒",
+    "skill": "大力播洒",
+    "tier": 2,
+    "tierText": "二阶",
+    "desc": "9格浇水",
+    "value": "20秒"
+   },
+   "special": false
+  },
+  {
+   "id": "banquet-03",
+   "name": "时蔬烧烤派对",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "土豆",
+     "quality": "purple"
+    },
+    {
+     "name": "番茄",
+     "quality": "purple"
+    },
+    {
+     "name": "黄瓜",
+     "quality": "purple"
+    },
+    {
+     "name": "胡萝卜",
+     "quality": "purple"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 100,
+   "effect": {
+    "raw": "快速翻土二阶（种地加速）70秒",
+    "skill": "快速翻土",
+    "tier": 2,
+    "tierText": "二阶",
+    "desc": "种地加速",
+    "value": "70秒"
+   },
+   "special": false
+  },
+  {
+   "id": "banquet-04",
+   "name": "多果流彩捞饭",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "谷物",
+     "quality": "purple"
+    },
+    {
+     "name": "绿色水果",
+     "quality": "normal"
+    },
+    {
+     "name": "红色水果",
+     "quality": "normal"
+    },
+    {
+     "name": "黄色水果",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 110,
+   "effect": null,
+   "special": false
+  },
+  {
+   "id": "banquet-05",
+   "name": "三色蔬焗饭",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "谷物",
+     "quality": "purple"
+    },
+    {
+     "name": "绿色蔬菜",
+     "quality": "normal"
+    },
+    {
+     "name": "红色蔬菜",
+     "quality": "normal"
+    },
+    {
+     "name": "黄色蔬菜",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 110,
+   "effect": {
+    "raw": "大力播洒二阶（9格浇水）20秒",
+    "skill": "大力播洒",
+    "tier": 2,
+    "tierText": "二阶",
+    "desc": "9格浇水",
+    "value": "20秒"
+   },
+   "special": false
+  },
+  {
+   "id": "banquet-06",
+   "name": "梦幻鲜风龙虾锅",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "龙虾",
+     "quality": "purple"
+    },
+    {
+     "name": "淡水鱼",
+     "quality": "normal"
+    },
+    {
+     "name": "贝",
+     "quality": "normal"
+    },
+    {
+     "name": "蘑菇",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 120,
+   "effect": {
+    "raw": "钓鱼之力二阶（放宽判定）40秒",
+    "skill": "钓鱼之力",
+    "tier": 2,
+    "tierText": "二阶",
+    "desc": "放宽判定",
+    "value": "40秒"
+   },
+   "special": false
+  },
+  {
+   "id": "banquet-07",
+   "name": "外婆菜饭",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "epic",
+   "gradeName": "梦幻",
+   "gradeColor": "gold",
+   "ingredients": [
+    {
+     "name": "谷物",
+     "quality": "gold"
+    },
+    {
+     "name": "胡萝卜",
+     "quality": "normal"
+    },
+    {
+     "name": "番茄",
+     "quality": "normal"
+    },
+    {
+     "name": "卷心菜",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 160,
+   "effect": {
+    "raw": "快速翻土三阶（种地加速）100秒",
+    "skill": "快速翻土",
+    "tier": 3,
+    "tierText": "三阶",
+    "desc": "种地加速",
+    "value": "100秒"
+   },
+   "special": false
+  },
+  {
+   "id": "banquet-08",
+   "name": "梦幻海岸虾鱼筵",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "epic",
+   "gradeName": "梦幻",
+   "gradeColor": "gold",
+   "ingredients": [
+    {
+     "name": "虾",
+     "quality": "gold"
+    },
+    {
+     "name": "鱼",
+     "quality": "normal"
+    },
+    {
+     "name": "蔬菜",
+     "quality": "normal"
+    },
+    {
+     "name": "蘑菇",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 170,
+   "effect": {
+    "raw": "轻盈潜行三阶（潜行）60秒",
+    "skill": "轻盈潜行",
+    "tier": 3,
+    "tierText": "三阶",
+    "desc": "潜行",
+    "value": "60秒"
+   },
+   "special": false,
+   "aliases": [
+    "梦幻海岸虾鱼鲢"
+   ]
+  },
+  {
+   "id": "banquet-09",
+   "name": "梦幻海贝海鲜烩",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "epic",
+   "gradeName": "梦幻",
+   "gradeColor": "gold",
+   "ingredients": [
+    {
+     "name": "贝",
+     "quality": "gold"
+    },
+    {
+     "name": "龙虾",
+     "quality": "normal"
+    },
+    {
+     "name": "蟹",
+     "quality": "normal"
+    },
+    {
+     "name": "蘑菇",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 170,
+   "effect": {
+    "raw": "轻盈潜行三阶（潜行）60秒",
+    "skill": "轻盈潜行",
+    "tier": 3,
+    "tierText": "三阶",
+    "desc": "潜行",
+    "value": "60秒"
+   },
+   "special": false
+  },
+  {
+   "id": "banquet-10",
+   "name": "梦幻鱼鲜寿司",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "epic",
+   "gradeName": "梦幻",
+   "gradeColor": "gold",
+   "ingredients": [
+    {
+     "name": "鱼",
+     "quality": "gold"
+    },
+    {
+     "name": "水稻",
+     "quality": "normal"
+    },
+    {
+     "name": "水稻",
+     "quality": "normal"
+    },
+    {
+     "name": "蔬菜",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 180,
+   "effect": {
+    "raw": "钓鱼之力三阶（放宽判定）60秒",
+    "skill": "钓鱼之力",
+    "tier": 3,
+    "tierText": "三阶",
+    "desc": "放宽判定",
+    "value": "60秒"
+   },
+   "special": false
+  },
+  {
+   "id": "banquet-11",
+   "name": "梦幻草莓奶蛋糕",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "epic",
+   "gradeName": "梦幻",
+   "gradeColor": "gold",
+   "ingredients": [
+    {
+     "name": "草莓",
+     "quality": "gold"
+    },
+    {
+     "name": "小麦",
+     "quality": "normal"
+    },
+    {
+     "name": "奶",
+     "quality": "normal"
+    },
+    {
+     "name": "奶",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 130,
+   "effect": {
+    "raw": "大力敲伐三阶（快速伐木敲矿）15次",
+    "skill": "大力敲伐",
+    "tier": 3,
+    "tierText": "三阶",
+    "desc": "快速伐木敲矿",
+    "value": "15次"
+   },
+   "special": false
+  },
+  {
+   "id": "banquet-12",
+   "name": "梦幻金玉满堂饭",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "epic",
+   "gradeName": "梦幻",
+   "gradeColor": "gold",
+   "ingredients": [
+    {
+     "name": "水稻",
+     "quality": "gold"
+    },
+    {
+     "name": "蔬菜",
+     "quality": "normal"
+    },
+    {
+     "name": "肉",
+     "quality": "normal"
+    },
+    {
+     "name": "蛋",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 150,
+   "effect": {
+    "raw": "快速翻土三阶（种地加速）100秒",
+    "skill": "快速翻土",
+    "tier": 3,
+    "tierText": "三阶",
+    "desc": "种地加速",
+    "value": "100秒"
+   },
+   "special": false
+  },
+  {
+   "id": "banquet-13",
+   "name": "梦幻番茄汤汁面",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "epic",
+   "gradeName": "梦幻",
+   "gradeColor": "gold",
+   "ingredients": [
+    {
+     "name": "番茄",
+     "quality": "gold"
+    },
+    {
+     "name": "小麦",
+     "quality": "normal"
+    },
+    {
+     "name": "大蒜",
+     "quality": "normal"
+    },
+    {
+     "name": "奶",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 150,
+   "effect": {
+    "raw": "快速翻土三阶（种地加速）100秒",
+    "skill": "快速翻土",
+    "tier": 3,
+    "tierText": "三阶",
+    "desc": "种地加速",
+    "value": "100秒"
+   },
+   "special": false
+  },
+  {
+   "id": "banquet-14",
+   "name": "梦幻星莓漫游派",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "epic",
+   "gradeName": "梦幻",
+   "gradeColor": "gold",
+   "ingredients": [
+    {
+     "name": "蓝莓",
+     "quality": "gold"
+    },
+    {
+     "name": "鱼",
+     "quality": "normal"
+    },
+    {
+     "name": "贝",
+     "quality": "normal"
+    },
+    {
+     "name": "小麦",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 170,
+   "effect": {
+    "raw": "大力敲伐三阶（快速伐木敲矿）15次",
+    "skill": "大力敲伐",
+    "tier": 3,
+    "tierText": "三阶",
+    "desc": "快速伐木敲矿",
+    "value": "15次"
+   },
+   "special": false,
+   "aliases": [
+    "梦幻星萄漫游派"
+   ]
+  },
+  {
+   "id": "banquet-15",
+   "name": "家常什锦砂锅",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "任意食材",
+     "quality": "normal"
+    },
+    {
+     "name": "任意食材",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 45,
+   "effect": null,
+   "special": true,
+   "effectNote": "特殊效果会随机出现",
+   "note": "什锦系列不能通过菜谱完成，必须使用自由烹饪模式；且不能和简单菜的食材、品质、厨具组合完全相同"
+  },
+  {
+   "id": "banquet-16",
+   "name": "家常什锦烧烤",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "任意食材",
+     "quality": "normal"
+    },
+    {
+     "name": "任意食材",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 45,
+   "effect": null,
+   "special": true,
+   "effectNote": "特殊效果会随机出现",
+   "note": "什锦系列不能通过菜谱完成，必须使用自由烹饪模式；且不能和简单菜的食材、品质、厨具组合完全相同"
+  },
+  {
+   "id": "banquet-17",
+   "name": "家常什锦饮",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "common",
+   "gradeName": "家常",
+   "gradeColor": "blue",
+   "ingredients": [
+    {
+     "name": "任意食材",
+     "quality": "normal"
+    },
+    {
+     "name": "任意食材",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "榨汁机",
+   "stamina": 40,
+   "effect": null,
+   "special": true,
+   "effectNote": "特殊效果会随机出现",
+   "note": "什锦系列不能通过菜谱完成，必须使用自由烹饪模式；且不能和简单菜的食材、品质、厨具组合完全相同"
+  },
+  {
+   "id": "banquet-18",
+   "name": "珍稀什锦砂锅",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "任意食材",
+     "quality": "purple"
+    },
+    {
+     "name": "任意食材",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 70,
+   "effect": null,
+   "special": true,
+   "effectNote": "特殊效果会随机出现",
+   "note": "什锦系列不能通过菜谱完成，必须使用自由烹饪模式；且不能和简单菜的食材、品质、厨具组合完全相同"
+  },
+  {
+   "id": "banquet-19",
+   "name": "珍稀什锦烧烤",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "任意食材",
+     "quality": "purple"
+    },
+    {
+     "name": "任意食材",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 70,
+   "effect": null,
+   "special": true,
+   "effectNote": "特殊效果会随机出现",
+   "note": "什锦系列不能通过菜谱完成，必须使用自由烹饪模式；且不能和简单菜的食材、品质、厨具组合完全相同"
+  },
+  {
+   "id": "banquet-20",
+   "name": "珍稀什锦饮",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "rare",
+   "gradeName": "珍稀",
+   "gradeColor": "purple",
+   "ingredients": [
+    {
+     "name": "任意食材",
+     "quality": "purple"
+    },
+    {
+     "name": "任意食材",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "榨汁机",
+   "stamina": 60,
+   "effect": null,
+   "special": true,
+   "effectNote": "特殊效果会随机出现",
+   "note": "什锦系列不能通过菜谱完成，必须使用自由烹饪模式；且不能和简单菜的食材、品质、厨具组合完全相同"
+  },
+  {
+   "id": "banquet-21",
+   "name": "梦幻什锦砂锅",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "epic",
+   "gradeName": "梦幻",
+   "gradeColor": "gold",
+   "ingredients": [
+    {
+     "name": "任意食材",
+     "quality": "gold"
+    },
+    {
+     "name": "任意食材",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "煮锅",
+   "stamina": 110,
+   "effect": null,
+   "special": true,
+   "effectNote": "特殊效果会随机出现",
+   "note": "什锦系列不能通过菜谱完成，必须使用自由烹饪模式；且不能和简单菜的食材、品质、厨具组合完全相同"
+  },
+  {
+   "id": "banquet-22",
+   "name": "梦幻什锦烧烤",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "epic",
+   "gradeName": "梦幻",
+   "gradeColor": "gold",
+   "ingredients": [
+    {
+     "name": "任意食材",
+     "quality": "gold"
+    },
+    {
+     "name": "任意食材",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "烤箱",
+   "stamina": 110,
+   "effect": null,
+   "special": true,
+   "effectNote": "特殊效果会随机出现",
+   "note": "什锦系列不能通过菜谱完成，必须使用自由烹饪模式；且不能和简单菜的食材、品质、厨具组合完全相同"
+  },
+  {
+   "id": "banquet-23",
+   "name": "梦幻什锦饮",
+   "category": "banquet",
+   "categoryName": "宴客菜",
+   "grade": "epic",
+   "gradeName": "梦幻",
+   "gradeColor": "gold",
+   "ingredients": [
+    {
+     "name": "任意食材",
+     "quality": "gold"
+    },
+    {
+     "name": "任意食材",
+     "quality": "normal"
+    }
+   ],
+   "cookware": "榨汁机",
+   "stamina": 100,
+   "effect": null,
+   "special": true,
+   "effectNote": "特殊效果会随机出现",
+   "note": "什锦系列不能通过菜谱完成，必须使用自由烹饪模式；且不能和简单菜的食材、品质、厨具组合完全相同"
+  }
+ ]
+}

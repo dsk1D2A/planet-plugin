@@ -1,0 +1,19 @@
+# 依赖
+node_modules/
+
+# 运行时缓存（图片、临时文件）
+data/cache/
+
+# 日志
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 字体：商业字体不随仓库分发，如需同款字形请自行获取授权后放入
+resources/fonts/*.ttf
+resources/fonts/*.otf
+resources/fonts/*.woff
+resources/fonts/*.woff2

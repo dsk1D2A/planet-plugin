@@ -1,0 +1,30 @@
+{
+  "name": "planet-plugin",
+  "version": "1.0.0",
+  "description": "TRSS-Yunzai / Miao-Yunzai 星布谷地插件：星球名片、群友 UID、菜谱图鉴（93 道料理）",
+  "type": "module",
+  "main": "index.js",
+  "author": "dsk1D2A",
+  "license": "MIT",
+  "homepage": "https://github.com/dsk1D2A/planet-plugin",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dsk1D2A/planet-plugin.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dsk1D2A/planet-plugin/issues"
+  },
+  "keywords": [
+    "yunzai",
+    "trss",
+    "miao",
+    "星布谷地",
+    "planet",
+    "米游社",
+    "菜谱",
+    "游戏记录"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

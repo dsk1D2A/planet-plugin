@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>星布谷地 · 群友UID</title>
+  <link rel="stylesheet" href="{{pluResPath}}group/group-uid.css">
+</head>
+<body>
+<div class="page">
+  <div class="container" id="container">
+    <div class="bg-layer"></div>
+
+    <header class="topbar">
+      <div class="brand">
+        <img class="brand-icon" src="{{pluResPath}}img/app-icon.png" alt="">
+        <div class="brand-text">
+          <div class="brand-title">星布谷地 · 群友UID</div>
+          <div class="brand-sub">PETIT PLANET · GROUP UID LIST</div>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <span class="pill">本群星球档案</span>
+        <span class="updated">更新于 {{updatedAtText}}</span>
+      </div>
+    </header>
+
+    <section class="summary">
+      <div class="summary-main">
+        <div class="group-name">{{groupName}}</div>
+        <div class="group-sub">群号 {{groupId}} · 已入住群友按 UID 排序{{if truncated}} · 仅统计前 {{checkedMembers}} 位成员{{/if}}</div>
+      </div>
+      <div class="summary-stats">
+        <div class="s-stat"><b>{{totalMembers}}</b><span>群成员</span></div>
+        <div class="s-stat highlight"><b>{{withRoleCount}}</b><span>已入住</span></div>
+        <div class="s-stat hexia"><b>{{hexiaCount}}</b><span>禾夏</span></div>
+        <div class="s-stat tafa"><b>{{tafaCount}}</b><span>塔法</span></div>
+      </div>
+    </section>
+
+    <section class="list-card {{if rows.length > 40}}many{{/if}}">
+      <div class="list-head">
+        <span class="col-rank">#</span>
+        <span class="col-user">群友</span>
+        <span class="col-uid">星布谷地 UID</span>
+        <span class="col-planet">星球</span>
+        <span class="col-region">区服</span>
+        <span class="col-days">入住</span>
+      </div>
+
+      {{if rows.length === 0}}
+      <div class="empty">
+        <div class="empty-icon">✦</div>
+        <div class="empty-title">本群还没有群友入住星布谷地</div>
+        <div class="empty-sub">绑定 Cookie 后发送 ^更新面板 就能出现在这里啦~</div>
+      </div>
+      {{else}}
+      <div class="rows">
+        {{each rows row i}}
+        <div class="row">
+          <span class="col-rank"><i class="rank-num">{{i + 1}}</i></span>
+          <span class="col-user">
+            <span class="avatar">
+              {{if row.avatar}}<img src="{{row.avatar}}" alt="">{{else}}<i>{{row.name.slice(0, 1)}}</i>{{/if}}
+            </span>
+            <span class="user-text">
+              <span class="user-name">{{row.name}}</span>
+              <span class="user-game">{{row.gameNickname || '—'}}{{if row.landName}} · {{row.landName}}{{/if}}</span>
+            </span>
+          </span>
+          <span class="col-uid"><i class="uid">{{row.planetUid}}</i></span>
+          <span class="col-planet"><i class="planet-badge {{row.galaxyClass}}">{{row.galaxyLabel}}</i></span>
+          <span class="col-region"><i class="region">{{row.regionName}}</i></span>
+          <span class="col-days">{{row.daysText}}</span>
+        </div>
+        {{/each}}
+      </div>
+      {{/if}}
+    </section>
+
+    <footer class="footer">
+      <div class="footer-left"><span class="footer-dot"></span>数据来自米游社 · 星布谷地星球名片 · 按 UID 排序{{if cached}} · 缓存结果{{/if}}</div>
+      <div class="footer-right">{{@copyright}}</div>
+    </footer>
+  </div>
+</div>
+</body>
+</html>
