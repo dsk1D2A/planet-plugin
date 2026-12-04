@@ -1,10 +1,10 @@
 /**
  * 星布谷地 - 菜谱
  *
- * 指令（^ 为星布谷地专用前缀）：
- *   ^菜谱                 按品级（家常 / 珍稀 / 梦幻）查看全部料理
- *   ^菜谱 关键词           筛选：品级、分类、菜名、食材、厨具、特殊效果
- *   ^料理名               查看具体菜单与效果，如 ^菌菇汤
+ * 指令（^ 可选：菜谱 / 料理名 支持不带前缀直接发送）：
+ *   菜谱 / ^菜谱                 按品级（家常 / 珍稀 / 梦幻）查看全部料理
+ *   菜谱 关键词 / ^菜谱 关键词    筛选：品级、分类、菜名、食材、厨具、特殊效果
+ *   料理名 / ^料理名             查看具体菜单与效果，如 菌菇汤 / ^菌菇汤
  *
  * 菜谱数据：plugins/planet-plugin/data/recipes.json（替换文件后自动生效）
  */
@@ -30,6 +30,8 @@ export class PlanetRecipe extends plugin {
       .sort((a, b) => b.length - a.length)
       .map(escapeReg)
     const nameAlt = names.length ? names.join('|') : '\\u0000'
+    // ^ 前缀可省略：菜谱 / 料理名 允许直接发送
+    const PREFIX = '(?:\\^+\\s*)?'
     super({
       name: '星布谷地·菜谱',
       dsc: '星布谷地菜谱：按品级查看料理，查询食材、厨具与特殊效果',
@@ -37,11 +39,11 @@ export class PlanetRecipe extends plugin {
       priority: -90000,
       rule: [
         {
-          reg: /^\^+\s*(?:星布谷地|星布|谷地)?\s*(?:菜谱|食谱|料理(?:大全|图鉴|列表|图册)?)\s*(.*)$/i,
+          reg: new RegExp(`^${PREFIX}(?:星布谷地|星布|谷地)?\\s*(?:菜谱|食谱|料理(?:大全|图鉴|列表|图册)?)\\s*(.*)$`, 'i'),
           fnc: 'recipeList',
         },
         {
-          reg: new RegExp(`^\\^+\\s*(?:星布谷地|星布|谷地)?\\s*(${nameAlt})\\s*$`),
+          reg: new RegExp(`^${PREFIX}(?:星布谷地|星布|谷地)?\\s*(${nameAlt})\\s*$`),
           fnc: 'recipeDetail',
         },
         {
@@ -55,7 +57,7 @@ export class PlanetRecipe extends plugin {
   async recipeList () {
     if (!Config.get('enable')) return false
     const msg = String(this.e.msg || '')
-    const matched = msg.match(/^\^+\s*(?:星布谷地|星布|谷地)?\s*(?:菜谱|食谱|料理(?:大全|图鉴|列表|图册)?)\s*(.*)$/is)
+    const matched = msg.match(/^(?:\^+\s*)?(?:星布谷地|星布|谷地)?\s*(?:菜谱|食谱|料理(?:大全|图鉴|列表|图册)?)\s*(.*)$/is)
     const keyword = (matched?.[1] || '').trim()
 
     // ^菜谱 备注：攻略图底部备注
@@ -79,7 +81,7 @@ export class PlanetRecipe extends plugin {
     if (!data.total) {
       await this.e.reply([
         `没有找到与 ${data.filterLabel || `「${keyword}」`} 相关的料理~`,
-        '发送 ^菜谱 查看全部料理，或直接发送 ^料理名 查看详情',
+        '发送 菜谱 查看全部料理，或直接发送 料理名（如 菌菇汤）查看详情',
       ].join('\n'))
       return true
     }
@@ -91,7 +93,7 @@ export class PlanetRecipe extends plugin {
   async recipeDetail () {
     if (!Config.get('enable')) return false
     const msg = String(this.e.msg || '')
-    const name = msg.replace(/^\^+\s*(?:星布谷地|星布|谷地)?\s*/, '').trim()
+    const name = msg.replace(/^(?:\^+\s*)?(?:星布谷地|星布|谷地)?\s*/, '').trim()
     const recipe = findByName(name)
     if (!recipe) return false
     return this.showDetail(recipe)
@@ -197,7 +199,7 @@ export class PlanetRecipe extends plugin {
         lines.push(names.slice(i, i + 8).join(' / '))
       }
     }
-    lines.push('发送 ^料理名 查看食材与特殊效果')
+    lines.push('发送 料理名（如 菌菇汤）查看食材与特殊效果')
     return lines.join('\n')
   }
 
