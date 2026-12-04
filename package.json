@@ -1,7 +1,7 @@
 {
   "name": "planet-plugin",
-  "version": "1.0.0",
-  "description": "TRSS-Yunzai / Miao-Yunzai 星布谷地插件：星球名片、群友 UID、菜谱图鉴（93 道料理）",
+  "version": "1.1.0",
+  "description": "TRSS-Yunzai / Miao-Yunzai 星布谷地插件：星球名片、群友 UID、菜谱图鉴（93 道料理）、友邻手册（礼物与好感词条）",
   "type": "module",
   "main": "index.js",
   "author": "dsk1D2A",
@@ -22,6 +22,8 @@
     "planet",
     "米游社",
     "菜谱",
+    "友邻",
+    "礼物",
     "游戏记录"
   ],
   "engines": {

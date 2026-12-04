@@ -168,6 +168,7 @@ html, body {
 .card-icon.green { background: linear-gradient(180deg, #9cc48a, #6f9b52); }
 .card-icon.gold { background: linear-gradient(180deg, #e3ba54, #c6952b); }
 .card-icon.rose { background: linear-gradient(180deg, #d294ab, #b06a86); }
+.card-icon.violet { background: linear-gradient(180deg, #b49ae0, #8a6ec0); }
 
 .card-title { font-size: 19px; letter-spacing: 1px; color: #574526; }
 .card-sub { margin-top: 3px; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 11px; color: #a89472; }

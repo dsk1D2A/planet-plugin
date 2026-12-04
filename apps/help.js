@@ -7,6 +7,7 @@
 import plugin from '../../../lib/plugins/plugin.js'
 import Config from '../components/config.js'
 import { loadRecipeData } from '../components/recipe.js'
+import { friendCount } from '../components/friend.js'
 import { log } from '../components/util.js'
 
 export class PlanetHelp extends plugin {
@@ -27,8 +28,12 @@ export class PlanetHelp extends plugin {
 
   async help () {
     let recipeTotal = 0
+    let friendTotal = 0
     try {
       recipeTotal = loadRecipeData().recipes.length
+    } catch {}
+    try {
+      friendTotal = friendCount()
     } catch {}
 
     let img = null
@@ -36,6 +41,7 @@ export class PlanetHelp extends plugin {
       if (this.e.runtime?.render) {
         img = await this.e.runtime.render('planet-plugin', 'help/help', {
           recipeTotal,
+          friendTotal,
           imgType: 'png',
           quality: 100,
         }, { retType: 'base64' })
@@ -45,7 +51,7 @@ export class PlanetHelp extends plugin {
     }
 
     if (!img) {
-      await this.e.reply(this.textFallback(recipeTotal))
+      await this.e.reply(this.textFallback(recipeTotal, friendTotal))
       return true
     }
 
@@ -54,6 +60,7 @@ export class PlanetHelp extends plugin {
       if (Config.get('showButtons') && typeof segment.button === 'function') {
         content.push(segment.button([
           { text: '菜谱图鉴', callback: '^菜谱' },
+          { text: '友邻手册', callback: '^友邻' },
           { text: '群友UID', callback: '^群友uid' },
           { text: '我的面板', callback: '^更新面板' },
         ]))
@@ -73,7 +80,7 @@ export class PlanetHelp extends plugin {
     return null
   }
 
-  textFallback (recipeTotal = 0) {
+  textFallback (recipeTotal = 0, friendTotal = 0) {
     return [
       '🌱 星布谷地插件 · 指令说明',
       '————————————',
@@ -89,6 +96,12 @@ export class PlanetHelp extends plugin {
       '  ^群友uid              列出本群已入住星布谷地的群友（禾夏/塔法）及 UID，按 UID 排序',
       '  ^群友uid 刷新          忽略缓存重新获取',
       '',
+      `【友邻手册】共 ${friendTotal} 位`,
+      '  ^友邻 / ^友邻列表     查看全部友邻（按来源：初始 / 禾夏 / 塔法 / 冰雪季）',
+      '  ^友邻 禾夏            只看某个来源的友邻',
+      '  ^云果                 查看单个友邻的喜爱礼物 / 好感 / 反感词条',
+      '  云果喜好              同上，可省略 ^（带「喜好」后缀即可）',
+      '',
       `【菜谱】共 ${recipeTotal} 道（^ 可省略）`,
       '  菜谱 / ^菜谱          按品级（家常 / 珍稀 / 梦幻）查看全部料理',
       '  菜谱 关键词           按品级、分类、食材、厨具、效果筛选',
@@ -99,7 +112,7 @@ export class PlanetHelp extends plugin {
       '  发送 #绑定cookie 绑定米游社 Cookie（# 仍为原神/米游社通用指令）',
       '  Cookie 失效时发送 #刷新ck',
       '',
-      '数据来源：米游社 · 星布谷地星球名片',
+      '数据来源：米游社 · 星布谷地星球名片；菜谱与友邻数据来自玩家三测整理',
       '温馨提示：图鉴数据可能存在数分钟延迟，请以游戏内为准~',
     ].join('\n')
   }

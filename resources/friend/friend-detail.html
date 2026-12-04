@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>星布谷地 · 友邻</title>
+  <link rel="stylesheet" href="{{pluResPath}}friend/friend-detail.css">
+</head>
+<body>
+<div class="page">
+  <div class="container" id="container">
+    <div class="bg-layer"></div>
+
+    <header class="topbar">
+      <div class="brand">
+        <img class="brand-icon" src="{{pluResPath}}img/app-icon.png" alt="">
+        <div class="brand-text">
+          <div class="brand-title">星布谷地 · 友邻手册</div>
+          <div class="brand-sub">PETIT PLANET · NEIGHBOR</div>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <span class="pill">{{groupName}}</span>
+        <span class="updated">{{updatedText}}</span>
+      </div>
+    </header>
+
+    <section class="hero group-{{group}}">
+      <div class="hero-deco star-a">✦</div>
+      <div class="hero-deco star-b">✦</div>
+      <div class="hero-deco ring"></div>
+      <div class="hero-deco ring-b"></div>
+
+      <div class="avatar-wrap">
+        {{if icon}}
+        <img class="avatar" src="{{icon}}" alt="{{name}}">
+        {{else}}
+        <div class="avatar-fallback">{{initial}}</div>
+        {{/if}}
+      </div>
+
+      <div class="hero-main">
+        <div class="name-row">
+          <span class="friend-name">{{name}}</span>
+          {{if en}}<span class="friend-en">{{en}}</span>{{/if}}
+        </div>
+        <div class="badge-row">
+          <span class="badge source-badge">来源 · {{groupName}}</span>
+          {{each aliases alias}}
+          <span class="badge alias-badge">别名 · {{alias}}</span>
+          {{/each}}
+        </div>
+        <div class="count-row">
+          <div class="count">
+            <b>{{giftsCount}}</b>
+            <span>喜爱礼物</span>
+          </div>
+          <div class="count like">
+            <b>{{likesCount}}</b>
+            <span>好感词条</span>
+          </div>
+          <div class="count dislike">
+            <b>{{dislikesCount}}</b>
+            <span>反感词条</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card gift-card">
+      <div class="card-head">
+        <span class="card-title">喜爱礼物</span>
+        <span class="card-tag">+3 / +4 好感</span>
+        <span class="card-sub">★ 为攻略图粉色高亮，优先赠送</span>
+      </div>
+      <div class="gifts">
+        {{each gifts gift}}
+        <div class="gift {{if gift.hot}}hot{{/if}}">
+          {{if gift.hot}}<span class="gift-star">★</span>{{else}}<span class="gift-dot"></span>{{/if}}
+          <span class="gift-name">{{gift.name}}</span>
+        </div>
+        {{/each}}
+      </div>
+    </section>
+
+    <div class="two-col">
+      <section class="card like-card">
+        <div class="card-head">
+          <span class="card-title">好感词条</span>
+          <span class="card-tag">+2 / +3</span>
+        </div>
+        <div class="tags">
+          {{each likes tag}}
+          <span class="tag like">{{tag}}</span>
+          {{/each}}
+        </div>
+      </section>
+
+      <section class="card dislike-card">
+        <div class="card-head">
+          <span class="card-title">反感词条</span>
+          <span class="card-tag red">减好感</span>
+        </div>
+        <div class="tags">
+          {{each dislikes tag}}
+          <span class="tag dislike">{{tag}}</span>
+          {{/each}}
+        </div>
+      </section>
+    </div>
+
+    {{if notes.length}}
+    <section class="note-card">
+      <span class="note-label">送礼提示</span>
+      <div class="note-text">
+        {{each notes note}}
+        <div class="note-line">{{note}}</div>
+        {{/each}}
+      </div>
+    </section>
+    {{/if}}
+
+    <footer class="footer">
+      <div class="footer-left"><span class="footer-dot"></span>数据来自 {{source}}</div>
+      <div class="footer-right">发送 ^友邻 查看全部 · {{@copyright}}</div>
+    </footer>
+  </div>
+</div>
+</body>
+</html>

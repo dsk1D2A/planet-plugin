@@ -21,7 +21,7 @@
       </div>
       <div class="topbar-right">
         <span class="pill">插件帮助</span>
-        <span class="updated">收录 {{recipeTotal}} 道料理</span>
+        <span class="updated">收录 {{recipeTotal}} 道料理 · {{friendTotal}} 位友邻</span>
       </div>
     </header>
 
@@ -37,7 +37,7 @@
           <span class="prefix-text">原神 / 米游社通用指令</span>
         </div>
       </div>
-      <div class="prefix-tip">本插件只占用 <b>^</b> 前缀，后面不用再加游戏名；<b>菜谱 / 料理名</b> 可省略前缀直接发送</div>
+      <div class="prefix-tip">本插件只占用 <b>^</b> 前缀，后面不用再加游戏名；<b>菜谱 / 料理名</b> 可省略前缀直接发送，<b>友邻名喜好</b> 同样可省略前缀</div>
     </section>
 
     <div class="cards">
@@ -76,6 +76,23 @@
           <li>只统计已入住星布谷地的群友，不显示“有 Cookie 但没玩”的成员</li>
           <li>首次统计约需数秒，之后走缓存会快很多</li>
         </ul>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <span class="card-icon violet">邻</span>
+          <div class="card-title-wrap">
+            <div class="card-title">友邻手册</div>
+            <div class="card-sub">喜爱礼物 / 好感 / 反感词条 · 共 {{friendTotal}} 位</div>
+          </div>
+        </div>
+        <div class="rows">
+          <div class="row"><span class="cmd">^友邻</span><span class="desc">查看全部友邻（按来源：初始 / 禾夏 / 塔法 / 冰雪季）</span></div>
+          <div class="row"><span class="cmd">^友邻 禾夏</span><span class="desc">只看某个来源的友邻</span></div>
+          <div class="row"><span class="cmd">^云果</span><span class="desc">查看单个友邻的礼物与词条</span></div>
+          <div class="row"><span class="cmd">云果喜好</span><span class="desc">同上，可省略 ^，带「喜好」后缀即可</span></div>
+        </div>
+        <div class="card-note">详情卡右侧展示官方透明头像；★ 为攻略图粉色高亮的较优礼物；词条为礼物标签，送对加好感、踩雷减好感。</div>
       </section>
 
       <section class="card">
@@ -131,7 +148,7 @@
         <div class="step-arrow">›</div>
         <div class="step">
           <span class="step-num">3</span>
-          <div class="step-text"><b>^群友uid / ^菜谱</b><span>探索群友与料理</span></div>
+          <div class="step-text"><b>^群友uid / ^菜谱 / ^友邻</b><span>探索群友、料理与友邻</span></div>
         </div>
       </div>
     </section>

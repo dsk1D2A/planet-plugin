@@ -1,0 +1,175 @@
+{
+  "title": "星布谷地 · 友邻手册",
+  "source": "三测友邻礼物偏好（整理 by 小铭同学 qaQ233）",
+  "version": "三测",
+  "updatedAt": "2026-12-04",
+  "desc": "三测版本友邻送礼参考：喜爱礼物（+3/+4）、好感词条（+2/+3）与反感词条。",
+  "notes": [
+    "表内粉色高亮（卡片里标 ★）为攻略图标注的较优礼物，一组通常 1~2 件，优先赠送更划算；",
+    "「好感词条」「反感词条」是礼物的标签，送带对应标签的礼物会额外加/减好感；",
+    "图源为玩家三测整理，版本更新后礼物与词条可能变动，请以游戏内实际效果为准。"
+  ],
+  "groups": [
+    { "id": "initial", "name": "初始", "desc": "初始星球", "color": "#6fae7a", "bg": "linear-gradient(135deg, #e9f6e6 0%, #d6ecda 60%, #c7e4cf 100%)" },
+    { "id": "hexia", "name": "禾夏", "desc": "禾夏星球", "color": "#5f9e5a", "bg": "linear-gradient(135deg, #eef8e4 0%, #dbefc9 58%, #cbe5b8 100%)" },
+    { "id": "taffeh", "name": "塔法", "desc": "塔法星球", "color": "#5f8fc0", "bg": "linear-gradient(135deg, #edf4fd 0%, #dbe9f8 58%, #c9def2 100%)" },
+    { "id": "snow", "name": "冰雪季", "desc": "冰雪季星球", "color": "#5f9fc0", "bg": "linear-gradient(135deg, #eef8fd 0%, #dcf0fa 56%, #c6e6f6 100%)" }
+  ],
+  "friends": [
+    {
+      "id": "yunguo",
+      "name": "云果",
+      "en": "Yunguo",
+      "aliases": ["果果"],
+      "group": "initial",
+      "icon": "https://cdn.petitplanet.wiki/Yunguo_Icon.png",
+      "gifts": [
+        { "name": "外婆菜饭", "hot": true },
+        { "name": "竹子" },
+        { "name": "竹香苹果冰" },
+        { "name": "苹果" }
+      ],
+      "likes": ["农牧装饰", "绿色", "肥料", "竹制", "红色"],
+      "dislikes": ["黑色", "塑料"]
+    },
+    {
+      "id": "isaki",
+      "name": "伊佐奇",
+      "en": "Isaki",
+      "aliases": ["伊奇奇"],
+      "group": "hexia",
+      "icon": "https://cdn.petitplanet.wiki/Isaki_Icon.png",
+      "gifts": [
+        { "name": "黄金大兜虫雕像", "hot": true },
+        { "name": "野趣犬屋" },
+        { "name": "独角仙米面包" },
+        { "name": "独角仙" }
+      ],
+      "likes": ["甲虫", "黄色", "木制", "户外装饰", "运动"],
+      "dislikes": ["鱼", "古典"]
+    },
+    {
+      "id": "dorjelang",
+      "name": "多杰朗",
+      "en": "Dorjelang",
+      "aliases": ["多莉莉"],
+      "group": "hexia",
+      "icon": "https://cdn.petitplanet.wiki/Dorjelang_Icon.png",
+      "gifts": [
+        { "name": "牧流云制帽箱", "hot": true },
+        { "name": "冬虫夏草煲" }
+      ],
+      "likes": ["红/橙色", "藤草", "烧烤", "含海鲜", "头部饰物", "浪漫"],
+      "dislikes": ["昆虫", "金属"]
+    },
+    {
+      "id": "manna",
+      "name": "蛮蛮",
+      "en": "Manna",
+      "aliases": ["Manna"],
+      "group": "hexia",
+      "icon": "https://cdn.petitplanet.wiki/Manna_Icon.png",
+      "gifts": [
+        { "name": "桃林侠风木人桩", "hot": true },
+        { "name": "桃林侠风梅花桩", "hot": true },
+        { "name": "专业放映机" }
+      ],
+      "likes": ["含水果", "白色", "黑色", "拖鞋"],
+      "dislikes": ["辣椒"]
+    },
+    {
+      "id": "msafiri",
+      "name": "萨菲里",
+      "en": "Msafiri",
+      "aliases": ["萨飞里"],
+      "group": "taffeh",
+      "icon": "https://cdn.petitplanet.wiki/Msafiri_Icon.png",
+      "gifts": [
+        { "name": "落日原风滚草", "hot": true },
+        { "name": "手作虎斑猫玩偶" },
+        { "name": "黄金仙人球盆栽" },
+        { "name": "拾穗麦草垛" },
+        { "name": "骄阳橙运动鞋" }
+      ],
+      "likes": ["烧烤", "棕色", "藤草"],
+      "dislikes": ["浴缸", "饮品"]
+    },
+    {
+      "id": "harpeno",
+      "name": "哈佩诺",
+      "en": "Harpeno",
+      "aliases": [],
+      "group": "taffeh",
+      "icon": "https://cdn.petitplanet.wiki/Harpeno_Icon.png",
+      "gifts": [
+        { "name": "泊光启航氛围灯", "hot": true },
+        { "name": "泊光充能书柜", "hot": true },
+        { "name": "有电充电桩" },
+        { "name": "卡拉红汁炖肉" }
+      ],
+      "likes": ["彩色", "炖菜", "木制", "眼镜", "石制物品", "素菜"],
+      "dislikes": ["玻璃", "笔记本电脑"]
+    },
+    {
+      "id": "tika",
+      "name": "缇卡",
+      "en": "Tika",
+      "aliases": ["媞卡"],
+      "group": "taffeh",
+      "icon": "https://cdn.petitplanet.wiki/Tika_Icon.png",
+      "gifts": [
+        { "name": "果果乐实验箱", "hot": true },
+        { "name": "时尚黑猫墨镜" },
+        { "name": "百果甜甜圈" },
+        { "name": "牛油果" }
+      ],
+      "likes": ["农牧装饰", "绿色", "木制", "树生水果", "含水果"],
+      "dislikes": ["杂草", "学术用品"]
+    },
+    {
+      "id": "medowlyn",
+      "name": "绵朵莉",
+      "en": "Medowlyn",
+      "aliases": ["棉朵莉"],
+      "group": "snow",
+      "icon": "https://cdn.petitplanet.wiki/Medowlyn_Icon.png",
+      "gifts": [
+        { "name": "毛绒天空玩偶", "hot": true },
+        { "name": "眠月睡袍" },
+        { "name": "云朵小饼干" },
+        { "name": "杂草" }
+      ],
+      "likes": ["玩偶", "白色", "蓝色", "鲜花", "连衣裙"],
+      "dislikes": ["金属", "海岸生物"]
+    },
+    {
+      "id": "rebella",
+      "name": "热贝尔",
+      "en": "Rebella",
+      "aliases": ["热贝儿"],
+      "group": "snow",
+      "icon": "https://cdn.petitplanet.wiki/Rebella_Icon.png",
+      "gifts": [
+        { "name": "鎏金石", "hot": true },
+        { "name": "轰炸大菇肉" }
+      ],
+      "likes": ["青色", "绿色", "石制", "荤菜", "冰箱"],
+      "dislikes": ["塑料", "素菜"]
+    },
+    {
+      "id": "heyu",
+      "name": "鹤玉",
+      "en": "Heyu",
+      "aliases": [],
+      "group": "snow",
+      "icon": "https://cdn.petitplanet.wiki/Heyu_Icon.png",
+      "gifts": [
+        { "name": "鹤长生书法组", "hot": true },
+        { "name": "得闲茶炉" },
+        { "name": "地三鲜" }
+      ],
+      "likes": ["甜点", "黑色", "白色"],
+      "dislikes": ["含鱼", "含海鲜"]
+    }
+  ]
+}

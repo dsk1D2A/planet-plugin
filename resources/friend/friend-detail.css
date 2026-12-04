@@ -1,0 +1,369 @@
+/* 星布谷地 · 友邻详情 */
+@font-face {
+  font-family: "HY-YuanLongHei";
+  src: url("../fonts/HY-YuanLongHei-75W.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --ink: #5b4a32;
+  --ink-2: #8b7757;
+  --ink-3: #b4a184;
+  --cream: #fffdf4;
+  --gold: #e7c46b;
+  --line: rgba(178, 143, 82, 0.22);
+  --leaf: #5f9e5a;
+  --sky: #4f86b8;
+  --rose: #c0716b;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  width: 820px;
+  background: transparent;
+  color: var(--ink);
+  font-family: "HY-YuanLongHei", "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  width: 820px;
+  padding: 18px;
+  background: linear-gradient(180deg, #f8eecd 0%, #f5e8c6 46%, #f2e3bd 100%);
+}
+
+.container {
+  position: relative;
+  width: 784px;
+  padding: 24px 28px 20px;
+  border-radius: 26px;
+  overflow: hidden;
+  background-color: #fbf5e4;
+  background-image: url("../img/page-repeat.png");
+  background-repeat: repeat;
+  background-size: 480px auto;
+  box-shadow: 0 10px 30px rgba(140, 109, 51, 0.12);
+}
+
+.bg-layer {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(120% 70% at 50% -10%, rgba(255, 248, 222, 0.95) 0%, rgba(255, 248, 222, 0) 60%),
+    linear-gradient(180deg, rgba(251, 245, 228, 0.32) 0%, rgba(251, 245, 228, 0.72) 100%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.container > *:not(.bg-layer) { position: relative; z-index: 1; }
+
+/* 顶部 */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.brand { display: flex; align-items: center; gap: 14px; }
+
+.brand-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(150, 118, 55, 0.22);
+}
+
+.brand-title { font-size: 24px; letter-spacing: 2px; color: #5c4a2f; line-height: 1.15; }
+.brand-sub {
+  margin-top: 4px;
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #a38d68;
+  font-weight: 600;
+}
+
+.topbar-right { display: flex; flex-direction: column; align-items: flex-end; gap: 7px; }
+
+.pill {
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #7b6234;
+  background: #f6e2ac;
+  border: 1px solid rgba(190, 155, 92, 0.5);
+}
+
+.updated { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 12px; color: #a9926b; }
+
+/* 主卡 */
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  padding: 24px 30px 26px;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid rgba(197, 158, 87, 0.32);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.hero.group-initial { background: linear-gradient(120deg, #eef9e8 0%, #dcf0d9 52%, #cde9d2 100%); }
+.hero.group-hexia { background: linear-gradient(120deg, #f0f9e6 0%, #dff0c9 52%, #cfe7bb 100%); }
+.hero.group-taffeh { background: linear-gradient(120deg, #eef5fd 0%, #dbe9f8 52%, #c9def2 100%); }
+.hero.group-snow { background: linear-gradient(120deg, #eff9fd 0%, #dcf0fa 52%, #c6e6f6 100%); }
+
+.hero-deco {
+  position: absolute;
+  color: rgba(255, 255, 255, 0.72);
+  pointer-events: none;
+}
+
+.hero-deco.star-a { top: 16px; right: 32px; font-size: 30px; }
+.hero-deco.star-b { bottom: 16px; right: 118px; font-size: 17px; opacity: 0.7; }
+.hero-deco.ring {
+  right: -46px;
+  top: -54px;
+  width: 196px;
+  height: 196px;
+  border-radius: 50%;
+  border: 10px solid rgba(255, 255, 255, 0.32);
+}
+.hero-deco.ring-b {
+  right: 92px;
+  bottom: -46px;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 7px solid rgba(255, 255, 255, 0.26);
+}
+
+.avatar-wrap {
+  position: relative;
+  flex: 0 0 auto;
+  width: 176px;
+  height: 176px;
+  border-radius: 32px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background:
+    radial-gradient(80% 62% at 50% 22%, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.4) 46%, rgba(255, 255, 255, 0.06) 100%),
+    rgba(255, 255, 255, 0.28);
+  border: 3px solid rgba(255, 255, 255, 0.82);
+  box-shadow: 0 10px 24px rgba(120, 110, 70, 0.18), inset 0 0 0 1px rgba(190, 155, 92, 0.24);
+}
+
+.avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  filter: drop-shadow(0 6px 10px rgba(120, 100, 60, 0.18));
+}
+
+.avatar-fallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 72px;
+  color: rgba(255, 255, 255, 0.92);
+  background: linear-gradient(160deg, rgba(120, 160, 120, 0.65), rgba(90, 120, 90, 0.6));
+  text-shadow: 0 2px 6px rgba(60, 60, 40, 0.24);
+}
+
+.hero-main { flex: 1 1 auto; min-width: 0; }
+
+.name-row { display: flex; align-items: baseline; gap: 14px; }
+
+.friend-name {
+  font-size: 42px;
+  line-height: 1.1;
+  letter-spacing: 4px;
+  color: #4f4026;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.friend-en {
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: #8d7850;
+  text-transform: uppercase;
+}
+
+.badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+
+.badge {
+  padding: 4px 13px 5px;
+  border-radius: 999px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #7b6234;
+  background: rgba(255, 253, 244, 0.8);
+  border: 1px solid rgba(190, 155, 92, 0.45);
+}
+
+.badge.source-badge { color: #fffdf7; background: linear-gradient(180deg, #8fbe6e, #6d9c52); border-color: rgba(90, 130, 70, 0.5); }
+.group-taffeh .badge.source-badge { background: linear-gradient(180deg, #7ca8d8, #5a86b8); border-color: rgba(80, 120, 160, 0.5); }
+.group-snow .badge.source-badge { background: linear-gradient(180deg, #7cb8d8, #5a94b8); border-color: rgba(80, 130, 160, 0.5); }
+.group-initial .badge.source-badge { background: linear-gradient(180deg, #82b98a, #5f9668); }
+
+.count-row { display: flex; gap: 10px; margin-top: 18px; }
+
+.count {
+  flex: 0 0 auto;
+  min-width: 118px;
+  padding: 10px 16px 11px;
+  border-radius: 16px;
+  background: rgba(255, 253, 244, 0.82);
+  border: 1px solid rgba(190, 155, 92, 0.32);
+  box-shadow: 0 4px 12px rgba(150, 118, 55, 0.05);
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+}
+
+.count b { font-size: 24px; color: #574526; letter-spacing: 1px; }
+.count span { font-size: 12px; color: #a08a66; letter-spacing: 1px; }
+.count.like b { color: #4f8a4a; }
+.count.dislike b { color: #b4645e; }
+
+/* 卡片 */
+.card {
+  margin-top: 14px;
+  padding: 16px 20px 18px;
+  border-radius: 20px;
+  background: rgba(255, 253, 244, 0.92);
+  border: 1px solid var(--line);
+  box-shadow: 0 8px 22px rgba(150, 118, 55, 0.07);
+}
+
+.card-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 13px; flex-wrap: wrap; }
+.card-title { font-size: 17px; letter-spacing: 1px; color: #574526; }
+
+.card-tag {
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: #8a6c33;
+  background: #f6e2ac;
+  border: 1px solid rgba(190, 155, 92, 0.42);
+  border-radius: 999px;
+  padding: 2px 9px;
+}
+
+.card-tag.red { color: #9a4d46; background: #f8dcd8; border-color: rgba(190, 110, 102, 0.42); }
+
+.card-sub { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 11px; color: #a89472; }
+
+/* 喜爱礼物 */
+.gifts { display: flex; flex-wrap: wrap; gap: 10px; }
+
+.gift {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 16px 11px;
+  border-radius: 14px;
+  background: #fffdf7;
+  border: 1px solid rgba(178, 143, 82, 0.24);
+  box-shadow: 0 3px 9px rgba(150, 118, 55, 0.05);
+}
+
+.gift.hot {
+  background: linear-gradient(120deg, #fff7e0 0%, #fbecc4 100%);
+  border-color: rgba(205, 160, 80, 0.62);
+  box-shadow: 0 5px 14px rgba(190, 145, 55, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+.gift-star { font-size: 14px; color: #c9932f; line-height: 1; }
+.gift-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex: 0 0 auto;
+  background: #cbb489;
+  box-shadow: 0 0 0 2px rgba(203, 180, 137, 0.2);
+}
+.gift-name { font-size: 16px; letter-spacing: 0.5px; color: #574526; white-space: nowrap; }
+.gift.hot .gift-name { color: #6b4f1e; }
+
+/* 好感 / 反感 两栏 */
+.two-col { display: flex; gap: 14px; align-items: stretch; }
+.two-col > .card { flex: 1 1 0; }
+
+.tags { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.tag {
+  padding: 6px 13px 7px;
+  border-radius: 11px;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  border: 1px solid transparent;
+}
+
+.tag.like {
+  color: #3f7440;
+  background: #eaf6e6;
+  border-color: rgba(95, 158, 90, 0.3);
+}
+
+.tag.dislike {
+  color: #9a4d46;
+  background: #fbeceb;
+  border-color: rgba(192, 113, 107, 0.3);
+}
+
+/* 提示 */
+.note-card {
+  margin-top: 14px;
+  padding: 14px 18px;
+  border-radius: 16px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  background: rgba(252, 243, 226, 0.92);
+  border: 1px dashed rgba(196, 158, 88, 0.55);
+}
+
+.note-label {
+  flex: 0 0 auto;
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #9a6a28;
+  background: #f6e2ac;
+  border-radius: 999px;
+  padding: 3px 11px;
+}
+
+.note-text {
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 12px;
+  line-height: 1.7;
+  color: #8a744c;
+}
+
+.note-line + .note-line { margin-top: 2px; }
+
+/* 页脚 */
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+  padding: 0 6px;
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 11px;
+  color: #a89472;
+}
+
+.footer-left { display: flex; align-items: center; gap: 7px; }
+.footer-dot { width: 6px; height: 6px; border-radius: 50%; background: #d9ac52; }
